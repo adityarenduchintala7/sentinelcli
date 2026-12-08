@@ -1,0 +1,5048 @@
+{
+  "name": "SentinelCLI",
+  "version": 1,
+  "categories": [
+    {
+      "id": "essentials",
+      "name": "Essentials",
+      "tagline": "First boot toolkit"
+    },
+    {
+      "id": "cyber",
+      "name": "Cyber Lab",
+      "tagline": "Recon / exploit / forensics"
+    },
+    {
+      "id": "arsenal",
+      "name": "Arsenal",
+      "tagline": "Red-team classics, Ubuntu-native"
+    },
+    {
+      "id": "wireless",
+      "name": "Wireless",
+      "tagline": "Wi-Fi, SDR & radio"
+    },
+    {
+      "id": "development",
+      "name": "Development",
+      "tagline": "Languages & toolchains"
+    },
+    {
+      "id": "containers",
+      "name": "Containers",
+      "tagline": "Docker, k8s, sandboxes"
+    },
+    {
+      "id": "networking",
+      "name": "Networking",
+      "tagline": "Servers, VPNs & diagnostics"
+    },
+    {
+      "id": "media",
+      "name": "Media",
+      "tagline": "Graphics, audio & video"
+    },
+    {
+      "id": "office",
+      "name": "Office",
+      "tagline": "Docs, notes & study"
+    },
+    {
+      "id": "internet",
+      "name": "Internet",
+      "tagline": "Browsers, chat & transfer"
+    },
+    {
+      "id": "utilities",
+      "name": "Utilities",
+      "tagline": "System & desktop tools"
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming",
+      "tagline": "Native, Wine & retro"
+    },
+    {
+      "id": "virtualization",
+      "name": "Virtualization",
+      "tagline": "VMs & machine emulation"
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "tagline": "Science & makers"
+    },
+    {
+      "id": "snap",
+      "name": "Snap Shelf",
+      "tagline": "Classic snap-only apps"
+    }
+  ],
+  "packages": [
+    {
+      "id": "firefox",
+      "name": "Firefox",
+      "source": "apt",
+      "package": "firefox",
+      "category": "internet",
+      "description": "Mozilla's fast, private web browser",
+      "aliases": [
+        "browser",
+        "mozilla"
+      ],
+      "note": "On Ubuntu 24.04 this installs the Snap version."
+    },
+    {
+      "id": "chromium-browser",
+      "name": "Chromium",
+      "source": "apt",
+      "package": "chromium-browser",
+      "category": "internet",
+      "description": "Open-source browser behind Google Chrome",
+      "aliases": [
+        "chrome",
+        "browser"
+      ],
+      "note": "On Ubuntu 24.04 this installs the Snap version."
+    },
+    {
+      "id": "epiphany-browser",
+      "name": "Epiphany",
+      "source": "apt",
+      "package": "epiphany-browser",
+      "category": "internet",
+      "description": "GNOME's simple, clean web browser",
+      "aliases": [
+        "webkit",
+        "browser"
+      ]
+    },
+    {
+      "id": "falkon",
+      "name": "Falkon",
+      "source": "apt",
+      "package": "falkon",
+      "category": "internet",
+      "description": "Lightweight Qt web browser",
+      "aliases": [
+        "browser"
+      ]
+    },
+    {
+      "id": "qutebrowser",
+      "name": "qutebrowser",
+      "source": "apt",
+      "package": "qutebrowser",
+      "category": "internet",
+      "description": "Keyboard-driven browser for power users",
+      "aliases": [
+        "browser"
+      ]
+    },
+    {
+      "id": "lynx",
+      "name": "Lynx",
+      "source": "apt",
+      "package": "lynx",
+      "category": "internet",
+      "description": "Classic text-only web browser",
+      "aliases": [
+        "browser",
+        "terminal"
+      ]
+    },
+    {
+      "id": "w3m",
+      "name": "w3m",
+      "source": "apt",
+      "package": "w3m",
+      "category": "internet",
+      "description": "Text-based web browser and pager",
+      "aliases": [
+        "browser",
+        "terminal"
+      ]
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "source": "apt",
+      "package": "git",
+      "category": "development",
+      "description": "Distributed version control system",
+      "aliases": [
+        "vcs"
+      ]
+    },
+    {
+      "id": "git-lfs",
+      "name": "Git LFS",
+      "source": "apt",
+      "package": "git-lfs",
+      "category": "development",
+      "description": "Large file storage extension for Git",
+      "aliases": [
+        "git",
+        "lfs"
+      ]
+    },
+    {
+      "id": "gh",
+      "name": "GitHub CLI",
+      "source": "apt",
+      "package": "gh",
+      "category": "development",
+      "description": "GitHub from the terminal",
+      "aliases": [
+        "github",
+        "git"
+      ]
+    },
+    {
+      "id": "neovim",
+      "name": "Neovim",
+      "source": "apt",
+      "package": "neovim",
+      "category": "development",
+      "description": "Modern, extensible Vim-based editor",
+      "aliases": [
+        "nvim",
+        "editor",
+        "vim"
+      ]
+    },
+    {
+      "id": "vim",
+      "name": "Vim",
+      "source": "apt",
+      "package": "vim",
+      "category": "development",
+      "description": "The classic modal text editor",
+      "aliases": [
+        "editor",
+        "vi"
+      ]
+    },
+    {
+      "id": "emacs",
+      "name": "Emacs",
+      "source": "apt",
+      "package": "emacs",
+      "category": "development",
+      "description": "Extensible, self-documenting editor",
+      "aliases": [
+        "editor"
+      ]
+    },
+    {
+      "id": "micro",
+      "name": "Micro",
+      "source": "apt",
+      "package": "micro",
+      "category": "development",
+      "description": "Modern, intuitive terminal editor",
+      "aliases": [
+        "editor"
+      ]
+    },
+    {
+      "id": "build-essential",
+      "name": "Build Essential",
+      "source": "apt",
+      "package": "build-essential",
+      "category": "development",
+      "description": "GCC, make and essential build tools",
+      "aliases": [
+        "gcc",
+        "compiler"
+      ]
+    },
+    {
+      "id": "gcc",
+      "name": "GCC",
+      "source": "apt",
+      "package": "gcc",
+      "category": "development",
+      "description": "GNU C and C++ compiler",
+      "aliases": [
+        "compiler",
+        "c"
+      ]
+    },
+    {
+      "id": "clang",
+      "name": "Clang",
+      "source": "apt",
+      "package": "clang",
+      "category": "development",
+      "description": "LLVM C/C++ compiler",
+      "aliases": [
+        "compiler",
+        "llvm"
+      ]
+    },
+    {
+      "id": "gdb",
+      "name": "GDB",
+      "source": "apt",
+      "package": "gdb",
+      "category": "development",
+      "description": "GNU debugger",
+      "aliases": [
+        "debugger"
+      ]
+    },
+    {
+      "id": "cmake",
+      "name": "CMake",
+      "source": "apt",
+      "package": "cmake",
+      "category": "development",
+      "description": "Cross-platform build system",
+      "aliases": [
+        "build"
+      ]
+    },
+    {
+      "id": "make",
+      "name": "Make",
+      "source": "apt",
+      "package": "make",
+      "category": "development",
+      "description": "Build automation tool",
+      "aliases": [
+        "build"
+      ]
+    },
+    {
+      "id": "python3-pip",
+      "name": "Python pip",
+      "source": "apt",
+      "package": "python3-pip",
+      "category": "development",
+      "description": "Python package installer",
+      "aliases": [
+        "python",
+        "pip"
+      ]
+    },
+    {
+      "id": "pipx",
+      "name": "pipx",
+      "source": "apt",
+      "package": "pipx",
+      "category": "development",
+      "description": "Install Python CLI apps in isolated environments",
+      "aliases": [
+        "python",
+        "pip"
+      ]
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "source": "apt",
+      "package": "nodejs",
+      "category": "development",
+      "description": "JavaScript runtime",
+      "aliases": [
+        "node",
+        "javascript",
+        "js"
+      ]
+    },
+    {
+      "id": "npm",
+      "name": "npm",
+      "source": "apt",
+      "package": "npm",
+      "category": "development",
+      "description": "Node.js package manager",
+      "aliases": [
+        "node",
+        "javascript"
+      ]
+    },
+    {
+      "id": "yarnpkg",
+      "name": "Yarn",
+      "source": "apt",
+      "package": "yarnpkg",
+      "category": "development",
+      "description": "Fast JavaScript package manager",
+      "aliases": [
+        "node",
+        "javascript"
+      ]
+    },
+    {
+      "id": "golang-go",
+      "name": "Go",
+      "source": "apt",
+      "package": "golang-go",
+      "category": "development",
+      "description": "The Go programming language",
+      "aliases": [
+        "golang",
+        "compiler"
+      ]
+    },
+    {
+      "id": "rustc",
+      "name": "Rust",
+      "source": "apt",
+      "package": "rustc",
+      "category": "development",
+      "description": "The Rust compiler",
+      "aliases": [
+        "rustlang",
+        "compiler"
+      ]
+    },
+    {
+      "id": "cargo",
+      "name": "Cargo",
+      "source": "apt",
+      "package": "cargo",
+      "category": "development",
+      "description": "Rust package manager",
+      "aliases": [
+        "rust",
+        "rustlang"
+      ]
+    },
+    {
+      "id": "openjdk-21-jdk",
+      "name": "OpenJDK 21",
+      "source": "apt",
+      "package": "openjdk-21-jdk",
+      "category": "development",
+      "description": "Java Development Kit 21",
+      "aliases": [
+        "java",
+        "jdk"
+      ]
+    },
+    {
+      "id": "maven",
+      "name": "Maven",
+      "source": "apt",
+      "package": "maven",
+      "category": "development",
+      "description": "Java build and dependency tool",
+      "aliases": [
+        "java",
+        "build"
+      ]
+    },
+    {
+      "id": "gradle",
+      "name": "Gradle",
+      "source": "apt",
+      "package": "gradle",
+      "category": "development",
+      "description": "Build automation for JVM projects",
+      "aliases": [
+        "java",
+        "build"
+      ]
+    },
+    {
+      "id": "ruby-full",
+      "name": "Ruby",
+      "source": "apt",
+      "package": "ruby-full",
+      "category": "development",
+      "description": "Ruby language and standard library",
+      "aliases": [
+        "ruby"
+      ]
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "source": "apt",
+      "package": "php",
+      "category": "development",
+      "description": "PHP scripting language",
+      "aliases": [
+        "web",
+        "server"
+      ]
+    },
+    {
+      "id": "composer",
+      "name": "Composer",
+      "source": "apt",
+      "package": "composer",
+      "category": "development",
+      "description": "Dependency manager for PHP",
+      "aliases": [
+        "php"
+      ]
+    },
+    {
+      "id": "lua5.4",
+      "name": "Lua",
+      "source": "apt",
+      "package": "lua5.4",
+      "category": "development",
+      "description": "Lightweight scripting language",
+      "aliases": [
+        "scripting"
+      ]
+    },
+    {
+      "id": "sqlite3",
+      "name": "SQLite",
+      "source": "apt",
+      "package": "sqlite3",
+      "category": "development",
+      "description": "Command-line interface for SQLite",
+      "aliases": [
+        "database",
+        "sql"
+      ]
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "source": "apt",
+      "package": "postgresql",
+      "category": "development",
+      "description": "Powerful open-source database",
+      "aliases": [
+        "postgres",
+        "database",
+        "sql"
+      ]
+    },
+    {
+      "id": "mysql-server",
+      "name": "MySQL",
+      "source": "apt",
+      "package": "mysql-server",
+      "category": "development",
+      "description": "MySQL database server",
+      "aliases": [
+        "database",
+        "sql"
+      ]
+    },
+    {
+      "id": "mariadb-server",
+      "name": "MariaDB",
+      "source": "apt",
+      "package": "mariadb-server",
+      "category": "development",
+      "description": "Community fork of MySQL",
+      "aliases": [
+        "mysql",
+        "database",
+        "sql"
+      ]
+    },
+    {
+      "id": "redis-server",
+      "name": "Redis",
+      "source": "apt",
+      "package": "redis-server",
+      "category": "development",
+      "description": "In-memory data store and cache",
+      "aliases": [
+        "database",
+        "cache"
+      ]
+    },
+    {
+      "id": "docker.io",
+      "name": "Docker",
+      "source": "apt",
+      "package": "docker.io",
+      "category": "containers",
+      "description": "Container platform for building and running apps",
+      "aliases": [
+        "containers",
+        "container"
+      ],
+      "note": "Add your user to the docker group to run containers without sudo."
+    },
+    {
+      "id": "docker-compose-v2",
+      "name": "Docker Compose",
+      "source": "apt",
+      "package": "docker-compose-v2",
+      "category": "containers",
+      "description": "Compose plugin for Docker",
+      "aliases": [
+        "docker",
+        "containers"
+      ]
+    },
+    {
+      "id": "podman",
+      "name": "Podman",
+      "source": "apt",
+      "package": "podman",
+      "category": "containers",
+      "description": "Daemonless container engine",
+      "aliases": [
+        "containers",
+        "docker"
+      ]
+    },
+    {
+      "id": "ansible",
+      "name": "Ansible",
+      "source": "apt",
+      "package": "ansible",
+      "category": "containers",
+      "description": "IT automation and configuration management",
+      "aliases": [
+        "automation",
+        "devops"
+      ]
+    },
+    {
+      "id": "jq",
+      "name": "jq",
+      "source": "apt",
+      "package": "jq",
+      "category": "development",
+      "description": "Command-line JSON processor",
+      "aliases": [
+        "json"
+      ]
+    },
+    {
+      "id": "yq",
+      "name": "yq",
+      "source": "apt",
+      "package": "yq",
+      "category": "development",
+      "description": "Command-line YAML processor",
+      "aliases": [
+        "yaml",
+        "json"
+      ]
+    },
+    {
+      "id": "httpie",
+      "name": "HTTPie",
+      "source": "apt",
+      "package": "httpie",
+      "category": "development",
+      "description": "Friendly command-line HTTP client",
+      "aliases": [
+        "http",
+        "api"
+      ]
+    },
+    {
+      "id": "curl",
+      "name": "curl",
+      "source": "apt",
+      "package": "curl",
+      "category": "development",
+      "description": "Command-line data transfer tool",
+      "aliases": [
+        "http",
+        "download"
+      ]
+    },
+    {
+      "id": "wget",
+      "name": "wget",
+      "source": "apt",
+      "package": "wget",
+      "category": "development",
+      "description": "Non-interactive network downloader",
+      "aliases": [
+        "download"
+      ]
+    },
+    {
+      "id": "tmux",
+      "name": "tmux",
+      "source": "apt",
+      "package": "tmux",
+      "category": "development",
+      "description": "Terminal multiplexer",
+      "aliases": [
+        "terminal",
+        "multiplexer"
+      ]
+    },
+    {
+      "id": "zsh",
+      "name": "Zsh",
+      "source": "apt",
+      "package": "zsh",
+      "category": "development",
+      "description": "Powerful interactive shell",
+      "aliases": [
+        "shell",
+        "terminal"
+      ]
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "source": "apt",
+      "package": "fish",
+      "category": "development",
+      "description": "Friendly interactive shell",
+      "aliases": [
+        "shell",
+        "terminal"
+      ]
+    },
+    {
+      "id": "ripgrep",
+      "name": "ripgrep",
+      "source": "apt",
+      "package": "ripgrep",
+      "category": "development",
+      "description": "Fast recursive text search",
+      "aliases": [
+        "grep",
+        "search"
+      ]
+    },
+    {
+      "id": "fd-find",
+      "name": "fd",
+      "source": "apt",
+      "package": "fd-find",
+      "category": "development",
+      "description": "Simple, fast find alternative",
+      "aliases": [
+        "find",
+        "search"
+      ]
+    },
+    {
+      "id": "bat",
+      "name": "bat",
+      "source": "apt",
+      "package": "bat",
+      "category": "development",
+      "description": "Cat clone with syntax highlighting",
+      "aliases": [
+        "cat",
+        "syntax"
+      ]
+    },
+    {
+      "id": "fzf",
+      "name": "fzf",
+      "source": "apt",
+      "package": "fzf",
+      "category": "development",
+      "description": "Fuzzy finder for the command line",
+      "aliases": [
+        "fuzzy",
+        "search"
+      ]
+    },
+    {
+      "id": "silversearcher-ag",
+      "name": "The Silver Searcher",
+      "source": "apt",
+      "package": "silversearcher-ag",
+      "category": "development",
+      "description": "Fast code search tool",
+      "aliases": [
+        "ag",
+        "grep",
+        "search"
+      ]
+    },
+    {
+      "id": "tree",
+      "name": "tree",
+      "source": "apt",
+      "package": "tree",
+      "category": "development",
+      "description": "Directory listing as a tree",
+      "aliases": [
+        "files",
+        "directory"
+      ]
+    },
+    {
+      "id": "htop",
+      "name": "htop",
+      "source": "apt",
+      "package": "htop",
+      "category": "development",
+      "description": "Interactive process viewer",
+      "aliases": [
+        "process",
+        "monitor",
+        "top"
+      ]
+    },
+    {
+      "id": "btop",
+      "name": "btop",
+      "source": "apt",
+      "package": "btop",
+      "category": "development",
+      "description": "Resource monitor with a slick UI",
+      "aliases": [
+        "process",
+        "monitor",
+        "top"
+      ]
+    },
+    {
+      "id": "ncdu",
+      "name": "ncdu",
+      "source": "apt",
+      "package": "ncdu",
+      "category": "development",
+      "description": "Disk usage analyzer for the terminal",
+      "aliases": [
+        "disk",
+        "du"
+      ]
+    },
+    {
+      "id": "duf",
+      "name": "duf",
+      "source": "apt",
+      "package": "duf",
+      "category": "development",
+      "description": "Disk usage and free space viewer",
+      "aliases": [
+        "disk",
+        "du"
+      ]
+    },
+    {
+      "id": "eza",
+      "name": "eza",
+      "source": "apt",
+      "package": "eza",
+      "category": "development",
+      "description": "Modern replacement for ls",
+      "aliases": [
+        "ls",
+        "listing"
+      ]
+    },
+    {
+      "id": "direnv",
+      "name": "direnv",
+      "source": "apt",
+      "package": "direnv",
+      "category": "development",
+      "description": "Per-directory shell environments",
+      "aliases": [
+        "env",
+        "shell"
+      ]
+    },
+    {
+      "id": "shellcheck",
+      "name": "ShellCheck",
+      "source": "apt",
+      "package": "shellcheck",
+      "category": "development",
+      "description": "Shell script static analysis",
+      "aliases": [
+        "shell",
+        "lint"
+      ]
+    },
+    {
+      "id": "shfmt",
+      "name": "shfmt",
+      "source": "apt",
+      "package": "shfmt",
+      "category": "development",
+      "description": "Shell script formatter",
+      "aliases": [
+        "shell",
+        "format"
+      ]
+    },
+    {
+      "id": "cloc",
+      "name": "cloc",
+      "source": "apt",
+      "package": "cloc",
+      "category": "development",
+      "description": "Count lines of code",
+      "aliases": [
+        "code",
+        "stats"
+      ]
+    },
+    {
+      "id": "tig",
+      "name": "tig",
+      "source": "apt",
+      "package": "tig",
+      "category": "development",
+      "description": "Text interface for Git",
+      "aliases": [
+        "git",
+        "tui"
+      ]
+    },
+    {
+      "id": "meld",
+      "name": "Meld",
+      "source": "apt",
+      "package": "meld",
+      "category": "development",
+      "description": "Visual diff and merge tool",
+      "aliases": [
+        "diff",
+        "merge"
+      ]
+    },
+    {
+      "id": "nvtop",
+      "name": "nvtop",
+      "source": "apt",
+      "package": "nvtop",
+      "category": "development",
+      "description": "GPU process monitor",
+      "aliases": [
+        "gpu",
+        "monitor"
+      ]
+    },
+    {
+      "id": "zoxide",
+      "name": "zoxide",
+      "source": "apt",
+      "package": "zoxide",
+      "category": "development",
+      "description": "Smarter cd command",
+      "aliases": [
+        "cd",
+        "navigation"
+      ]
+    },
+    {
+      "id": "doxygen",
+      "name": "Doxygen",
+      "source": "apt",
+      "package": "doxygen",
+      "category": "development",
+      "description": "Documentation generator from source",
+      "aliases": [
+        "docs"
+      ]
+    },
+    {
+      "id": "graphviz",
+      "name": "Graphviz",
+      "source": "apt",
+      "package": "graphviz",
+      "category": "development",
+      "description": "Graph visualization tools",
+      "aliases": [
+        "graphs",
+        "diagrams"
+      ]
+    },
+    {
+      "id": "vlc",
+      "name": "VLC",
+      "source": "apt",
+      "package": "vlc",
+      "category": "media",
+      "description": "Plays almost every media format",
+      "aliases": [
+        "video",
+        "media",
+        "player"
+      ]
+    },
+    {
+      "id": "mpv",
+      "name": "mpv",
+      "source": "apt",
+      "package": "mpv",
+      "category": "media",
+      "description": "Minimal, powerful media player",
+      "aliases": [
+        "video",
+        "media",
+        "player"
+      ]
+    },
+    {
+      "id": "celluloid",
+      "name": "Celluloid",
+      "source": "apt",
+      "package": "celluloid",
+      "category": "media",
+      "description": "GTK front-end for mpv",
+      "aliases": [
+        "video",
+        "player"
+      ]
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg",
+      "source": "apt",
+      "package": "ffmpeg",
+      "category": "media",
+      "description": "Record, convert and stream audio and video",
+      "aliases": [
+        "video",
+        "audio",
+        "convert"
+      ]
+    },
+    {
+      "id": "gstreamer1.0-plugins-good",
+      "name": "GStreamer Plugins",
+      "source": "apt",
+      "package": "gstreamer1.0-plugins-good",
+      "category": "media",
+      "description": "Common GStreamer codecs and plugins",
+      "aliases": [
+        "codecs",
+        "video"
+      ]
+    },
+    {
+      "id": "ubuntu-restricted-extras",
+      "name": "Ubuntu Restricted Extras",
+      "source": "apt",
+      "package": "ubuntu-restricted-extras",
+      "category": "media",
+      "description": "Codecs, fonts and media support",
+      "aliases": [
+        "codecs",
+        "media",
+        "fonts"
+      ]
+    },
+    {
+      "id": "gimp",
+      "name": "GIMP",
+      "source": "apt",
+      "package": "gimp",
+      "category": "media",
+      "description": "Advanced image editor",
+      "aliases": [
+        "photoshop",
+        "image",
+        "photo"
+      ]
+    },
+    {
+      "id": "inkscape",
+      "name": "Inkscape",
+      "source": "apt",
+      "package": "inkscape",
+      "category": "media",
+      "description": "Vector graphics editor",
+      "aliases": [
+        "svg",
+        "vector",
+        "design"
+      ]
+    },
+    {
+      "id": "krita",
+      "name": "Krita",
+      "source": "apt",
+      "package": "krita",
+      "category": "media",
+      "description": "Digital painting studio",
+      "aliases": [
+        "drawing",
+        "painting",
+        "art"
+      ]
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "source": "apt",
+      "package": "blender",
+      "category": "media",
+      "description": "3D creation suite",
+      "aliases": [
+        "3d",
+        "animation",
+        "modeling"
+      ]
+    },
+    {
+      "id": "kdenlive",
+      "name": "Kdenlive",
+      "source": "apt",
+      "package": "kdenlive",
+      "category": "media",
+      "description": "Video editor from KDE",
+      "aliases": [
+        "video",
+        "editor"
+      ]
+    },
+    {
+      "id": "shotcut",
+      "name": "Shotcut",
+      "source": "apt",
+      "package": "shotcut",
+      "category": "media",
+      "description": "Cross-platform video editor",
+      "aliases": [
+        "video",
+        "editor"
+      ]
+    },
+    {
+      "id": "openshot-qt",
+      "name": "OpenShot",
+      "source": "apt",
+      "package": "openshot-qt",
+      "category": "media",
+      "description": "Simple video editor",
+      "aliases": [
+        "video",
+        "editor"
+      ]
+    },
+    {
+      "id": "obs-studio",
+      "name": "OBS Studio",
+      "source": "apt",
+      "package": "obs-studio",
+      "category": "media",
+      "description": "Screen recording and livestreaming",
+      "aliases": [
+        "streaming",
+        "recording",
+        "stream"
+      ]
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "source": "apt",
+      "package": "audacity",
+      "category": "media",
+      "description": "Audio recording and editing",
+      "aliases": [
+        "audio",
+        "record"
+      ]
+    },
+    {
+      "id": "ardour",
+      "name": "Ardour",
+      "source": "apt",
+      "package": "ardour",
+      "category": "media",
+      "description": "Digital audio workstation",
+      "aliases": [
+        "audio",
+        "daw",
+        "music"
+      ]
+    },
+    {
+      "id": "lmms",
+      "name": "LMMS",
+      "source": "apt",
+      "package": "lmms",
+      "category": "media",
+      "description": "Music production software",
+      "aliases": [
+        "music",
+        "beat",
+        "daw"
+      ]
+    },
+    {
+      "id": "handbrake",
+      "name": "HandBrake",
+      "source": "apt",
+      "package": "handbrake",
+      "category": "media",
+      "description": "Video transcoder",
+      "aliases": [
+        "video",
+        "transcode"
+      ]
+    },
+    {
+      "id": "mkvtoolnix-gui",
+      "name": "MKVToolNix",
+      "source": "apt",
+      "package": "mkvtoolnix-gui",
+      "category": "media",
+      "description": "Toolkit for Matroska video files",
+      "aliases": [
+        "mkv",
+        "video"
+      ]
+    },
+    {
+      "id": "imagemagick",
+      "name": "ImageMagick",
+      "source": "apt",
+      "package": "imagemagick",
+      "category": "media",
+      "description": "Image conversion and editing suite",
+      "aliases": [
+        "image",
+        "convert"
+      ]
+    },
+    {
+      "id": "darktable",
+      "name": "darktable",
+      "source": "apt",
+      "package": "darktable",
+      "category": "media",
+      "description": "Photography workflow and RAW editor",
+      "aliases": [
+        "photo",
+        "raw"
+      ]
+    },
+    {
+      "id": "rawtherapee",
+      "name": "RawTherapee",
+      "source": "apt",
+      "package": "rawtherapee",
+      "category": "media",
+      "description": "RAW photo processing",
+      "aliases": [
+        "photo",
+        "raw"
+      ]
+    },
+    {
+      "id": "digikam",
+      "name": "digiKam",
+      "source": "apt",
+      "package": "digikam",
+      "category": "media",
+      "description": "Photo management suite",
+      "aliases": [
+        "photo"
+      ]
+    },
+    {
+      "id": "shotwell",
+      "name": "Shotwell",
+      "source": "apt",
+      "package": "shotwell",
+      "category": "media",
+      "description": "Photo manager for GNOME",
+      "aliases": [
+        "photo"
+      ]
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese",
+      "source": "apt",
+      "package": "cheese",
+      "category": "media",
+      "description": "Webcam photo and video booth",
+      "aliases": [
+        "webcam",
+        "camera"
+      ]
+    },
+    {
+      "id": "simple-scan",
+      "name": "Simple Scan",
+      "source": "apt",
+      "package": "simple-scan",
+      "category": "media",
+      "description": "Scan documents from your scanner",
+      "aliases": [
+        "scanner"
+      ]
+    },
+    {
+      "id": "yt-dlp",
+      "name": "yt-dlp",
+      "source": "apt",
+      "package": "yt-dlp",
+      "category": "media",
+      "description": "Download videos from the web",
+      "aliases": [
+        "youtube",
+        "download",
+        "video"
+      ]
+    },
+    {
+      "id": "rhythmbox",
+      "name": "Rhythmbox",
+      "source": "apt",
+      "package": "rhythmbox",
+      "category": "media",
+      "description": "Music player and library",
+      "aliases": [
+        "music",
+        "player"
+      ]
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "source": "apt",
+      "package": "strawberry",
+      "category": "media",
+      "description": "Music player for audiophiles",
+      "aliases": [
+        "music",
+        "player"
+      ]
+    },
+    {
+      "id": "audacious",
+      "name": "Audacious",
+      "source": "apt",
+      "package": "audacious",
+      "category": "media",
+      "description": "Lightweight music player",
+      "aliases": [
+        "music",
+        "player"
+      ]
+    },
+    {
+      "id": "smplayer",
+      "name": "SMPlayer",
+      "source": "apt",
+      "package": "smplayer",
+      "category": "media",
+      "description": "Media player with YouTube support",
+      "aliases": [
+        "video",
+        "player"
+      ]
+    },
+    {
+      "id": "totem",
+      "name": "GNOME Videos",
+      "source": "apt",
+      "package": "totem",
+      "category": "media",
+      "description": "GNOME's video player",
+      "aliases": [
+        "video",
+        "player"
+      ]
+    },
+    {
+      "id": "libreoffice",
+      "name": "LibreOffice",
+      "source": "apt",
+      "package": "libreoffice",
+      "category": "office",
+      "description": "Full office suite",
+      "aliases": [
+        "office",
+        "word",
+        "excel",
+        "writer",
+        "calc"
+      ]
+    },
+    {
+      "id": "thunderbird",
+      "name": "Thunderbird",
+      "source": "apt",
+      "package": "thunderbird",
+      "category": "office",
+      "description": "Email and calendar client",
+      "aliases": [
+        "email",
+        "mail"
+      ],
+      "note": "On Ubuntu 24.04 this installs the Snap version."
+    },
+    {
+      "id": "evolution",
+      "name": "Evolution",
+      "source": "apt",
+      "package": "evolution",
+      "category": "office",
+      "description": "GNOME's mail and calendar client",
+      "aliases": [
+        "email",
+        "mail"
+      ]
+    },
+    {
+      "id": "geary",
+      "name": "Geary",
+      "source": "apt",
+      "package": "geary",
+      "category": "office",
+      "description": "Simple email client",
+      "aliases": [
+        "email",
+        "mail"
+      ]
+    },
+    {
+      "id": "gedit",
+      "name": "gedit",
+      "source": "apt",
+      "package": "gedit",
+      "category": "office",
+      "description": "GNOME text editor",
+      "aliases": [
+        "editor",
+        "text"
+      ]
+    },
+    {
+      "id": "kate",
+      "name": "Kate",
+      "source": "apt",
+      "package": "kate",
+      "category": "office",
+      "description": "Advanced text editor from KDE",
+      "aliases": [
+        "editor",
+        "text"
+      ]
+    },
+    {
+      "id": "xournalpp",
+      "name": "Xournal++",
+      "source": "apt",
+      "package": "xournalpp",
+      "category": "office",
+      "description": "Handwrite notes and annotate PDFs",
+      "aliases": [
+        "notes",
+        "pdf",
+        "handwriting"
+      ]
+    },
+    {
+      "id": "okular",
+      "name": "Okular",
+      "source": "apt",
+      "package": "okular",
+      "category": "office",
+      "description": "Universal document viewer",
+      "aliases": [
+        "pdf",
+        "documents"
+      ]
+    },
+    {
+      "id": "evince",
+      "name": "Evince",
+      "source": "apt",
+      "package": "evince",
+      "category": "office",
+      "description": "Document viewer for GNOME",
+      "aliases": [
+        "pdf",
+        "documents"
+      ]
+    },
+    {
+      "id": "zathura",
+      "name": "Zathura",
+      "source": "apt",
+      "package": "zathura",
+      "category": "office",
+      "description": "Minimal, keyboard-driven PDF viewer",
+      "aliases": [
+        "pdf",
+        "documents"
+      ]
+    },
+    {
+      "id": "calibre",
+      "name": "Calibre",
+      "source": "apt",
+      "package": "calibre",
+      "category": "office",
+      "description": "Ebook library and manager",
+      "aliases": [
+        "ebook",
+        "books"
+      ]
+    },
+    {
+      "id": "foliate",
+      "name": "Foliate",
+      "source": "apt",
+      "package": "foliate",
+      "category": "office",
+      "description": "Simple ebook reader",
+      "aliases": [
+        "ebook",
+        "books"
+      ]
+    },
+    {
+      "id": "anki",
+      "name": "Anki",
+      "source": "apt",
+      "package": "anki",
+      "category": "office",
+      "description": "Flashcards for spaced repetition",
+      "aliases": [
+        "flashcards",
+        "study"
+      ]
+    },
+    {
+      "id": "gnucash",
+      "name": "GnuCash",
+      "source": "apt",
+      "package": "gnucash",
+      "category": "office",
+      "description": "Personal and small-business accounting",
+      "aliases": [
+        "finance",
+        "accounting"
+      ]
+    },
+    {
+      "id": "homebank",
+      "name": "HomeBank",
+      "source": "apt",
+      "package": "homebank",
+      "category": "office",
+      "description": "Personal finance manager",
+      "aliases": [
+        "finance"
+      ]
+    },
+    {
+      "id": "scribus",
+      "name": "Scribus",
+      "source": "apt",
+      "package": "scribus",
+      "category": "office",
+      "description": "Desktop publishing",
+      "aliases": [
+        "publishing",
+        "design"
+      ]
+    },
+    {
+      "id": "pandoc",
+      "name": "Pandoc",
+      "source": "apt",
+      "package": "pandoc",
+      "category": "office",
+      "description": "Universal document converter",
+      "aliases": [
+        "convert",
+        "markdown",
+        "documents"
+      ]
+    },
+    {
+      "id": "texlive-full",
+      "name": "TeX Live",
+      "source": "apt",
+      "package": "texlive-full",
+      "category": "office",
+      "description": "Complete LaTeX distribution",
+      "aliases": [
+        "latex",
+        "tex"
+      ],
+      "note": "Large download - several GB."
+    },
+    {
+      "id": "texmaker",
+      "name": "Texmaker",
+      "source": "apt",
+      "package": "texmaker",
+      "category": "office",
+      "description": "LaTeX editor",
+      "aliases": [
+        "latex",
+        "editor"
+      ]
+    },
+    {
+      "id": "focuswriter",
+      "name": "FocusWriter",
+      "source": "apt",
+      "package": "focuswriter",
+      "category": "office",
+      "description": "Distraction-free writing",
+      "aliases": [
+        "writing",
+        "editor"
+      ]
+    },
+    {
+      "id": "dia",
+      "name": "Dia",
+      "source": "apt",
+      "package": "dia",
+      "category": "office",
+      "description": "Diagram editor",
+      "aliases": [
+        "diagrams",
+        "flowchart"
+      ]
+    },
+    {
+      "id": "hexchat",
+      "name": "HexChat",
+      "source": "apt",
+      "package": "hexchat",
+      "category": "internet",
+      "description": "IRC chat client",
+      "aliases": [
+        "irc",
+        "chat"
+      ]
+    },
+    {
+      "id": "weechat",
+      "name": "WeeChat",
+      "source": "apt",
+      "package": "weechat",
+      "category": "internet",
+      "description": "Extensible IRC client",
+      "aliases": [
+        "irc",
+        "chat",
+        "terminal"
+      ]
+    },
+    {
+      "id": "irssi",
+      "name": "Irssi",
+      "source": "apt",
+      "package": "irssi",
+      "category": "internet",
+      "description": "Classic terminal IRC client",
+      "aliases": [
+        "irc",
+        "chat",
+        "terminal"
+      ]
+    },
+    {
+      "id": "pidgin",
+      "name": "Pidgin",
+      "source": "apt",
+      "package": "pidgin",
+      "category": "internet",
+      "description": "Multi-protocol instant messaging",
+      "aliases": [
+        "chat",
+        "messaging"
+      ]
+    },
+    {
+      "id": "mumble",
+      "name": "Mumble",
+      "source": "apt",
+      "package": "mumble",
+      "category": "internet",
+      "description": "Low-latency voice chat",
+      "aliases": [
+        "voice",
+        "chat"
+      ]
+    },
+    {
+      "id": "remmina",
+      "name": "Remmina",
+      "source": "apt",
+      "package": "remmina",
+      "category": "internet",
+      "description": "Remote desktop client",
+      "aliases": [
+        "remote",
+        "rdp",
+        "vnc"
+      ]
+    },
+    {
+      "id": "filezilla",
+      "name": "FileZilla",
+      "source": "apt",
+      "package": "filezilla",
+      "category": "internet",
+      "description": "FTP and SFTP client",
+      "aliases": [
+        "ftp",
+        "sftp"
+      ]
+    },
+    {
+      "id": "transmission-gtk",
+      "name": "Transmission",
+      "source": "apt",
+      "package": "transmission-gtk",
+      "category": "internet",
+      "description": "BitTorrent client",
+      "aliases": [
+        "torrent",
+        "bittorrent"
+      ]
+    },
+    {
+      "id": "qbittorrent",
+      "name": "qBittorrent",
+      "source": "apt",
+      "package": "qbittorrent",
+      "category": "internet",
+      "description": "Feature-rich BitTorrent client",
+      "aliases": [
+        "torrent",
+        "bittorrent"
+      ]
+    },
+    {
+      "id": "deluge",
+      "name": "Deluge",
+      "source": "apt",
+      "package": "deluge",
+      "category": "internet",
+      "description": "Lightweight BitTorrent client",
+      "aliases": [
+        "torrent",
+        "bittorrent"
+      ]
+    },
+    {
+      "id": "kdeconnect",
+      "name": "KDE Connect",
+      "source": "apt",
+      "package": "kdeconnect",
+      "category": "internet",
+      "description": "Connect your phone and desktop",
+      "aliases": [
+        "phone",
+        "android"
+      ]
+    },
+    {
+      "id": "syncthing",
+      "name": "Syncthing",
+      "source": "apt",
+      "package": "syncthing",
+      "category": "internet",
+      "description": "Continuous file synchronization",
+      "aliases": [
+        "sync",
+        "files"
+      ]
+    },
+    {
+      "id": "keepassxc",
+      "name": "KeePassXC",
+      "source": "apt",
+      "package": "keepassxc",
+      "category": "cyber",
+      "description": "Offline password manager",
+      "aliases": [
+        "password",
+        "keepass",
+        "vault"
+      ]
+    },
+    {
+      "id": "timeshift",
+      "name": "Timeshift",
+      "source": "apt",
+      "package": "timeshift",
+      "category": "utilities",
+      "description": "System restore snapshots",
+      "aliases": [
+        "backup",
+        "snapshot",
+        "restore"
+      ]
+    },
+    {
+      "id": "backintime-qt",
+      "name": "Back In Time",
+      "source": "apt",
+      "package": "backintime-qt",
+      "category": "utilities",
+      "description": "Simple backup tool",
+      "aliases": [
+        "backup"
+      ]
+    },
+    {
+      "id": "deja-dup",
+      "name": "Deja Dup",
+      "source": "apt",
+      "package": "deja-dup",
+      "category": "utilities",
+      "description": "GNOME backup utility",
+      "aliases": [
+        "backup"
+      ]
+    },
+    {
+      "id": "gparted",
+      "name": "GParted",
+      "source": "apt",
+      "package": "gparted",
+      "category": "utilities",
+      "description": "Partition editor",
+      "aliases": [
+        "partition",
+        "disk"
+      ]
+    },
+    {
+      "id": "gnome-disk-utility",
+      "name": "GNOME Disks",
+      "source": "apt",
+      "package": "gnome-disk-utility",
+      "category": "utilities",
+      "description": "Disk management utility",
+      "aliases": [
+        "disk",
+        "partition"
+      ]
+    },
+    {
+      "id": "gnome-tweaks",
+      "name": "GNOME Tweaks",
+      "source": "apt",
+      "package": "gnome-tweaks",
+      "category": "utilities",
+      "description": "Fine-tune the GNOME desktop",
+      "aliases": [
+        "tweaks",
+        "customization",
+        "desktop"
+      ]
+    },
+    {
+      "id": "dconf-editor",
+      "name": "dconf Editor",
+      "source": "apt",
+      "package": "dconf-editor",
+      "category": "utilities",
+      "description": "Edit GNOME settings directly",
+      "aliases": [
+        "settings",
+        "gnome"
+      ]
+    },
+    {
+      "id": "synaptic",
+      "name": "Synaptic",
+      "source": "apt",
+      "package": "synaptic",
+      "category": "utilities",
+      "description": "Graphical package manager",
+      "aliases": [
+        "packages",
+        "apt"
+      ]
+    },
+    {
+      "id": "flatpak",
+      "name": "Flatpak",
+      "source": "apt",
+      "package": "flatpak",
+      "category": "utilities",
+      "description": "App sandboxing and distribution",
+      "aliases": [
+        "apps",
+        "packages"
+      ]
+    },
+    {
+      "id": "snapd",
+      "name": "Snapd",
+      "source": "apt",
+      "package": "snapd",
+      "category": "utilities",
+      "description": "Canonical's app packaging system",
+      "aliases": [
+        "snap",
+        "packages"
+      ]
+    },
+    {
+      "id": "bleachbit",
+      "name": "BleachBit",
+      "source": "apt",
+      "package": "bleachbit",
+      "category": "utilities",
+      "description": "Free disk space and clean caches",
+      "aliases": [
+        "cleaner",
+        "disk"
+      ]
+    },
+    {
+      "id": "hplip",
+      "name": "HPLIP",
+      "source": "apt",
+      "package": "hplip",
+      "category": "utilities",
+      "description": "HP printer and scanner drivers",
+      "aliases": [
+        "printer",
+        "hp"
+      ]
+    },
+    {
+      "id": "cups",
+      "name": "CUPS",
+      "source": "apt",
+      "package": "cups",
+      "category": "utilities",
+      "description": "Printing system",
+      "aliases": [
+        "printer",
+        "print"
+      ]
+    },
+    {
+      "id": "ufw",
+      "name": "UFW",
+      "source": "apt",
+      "package": "ufw",
+      "category": "utilities",
+      "description": "Uncomplicated firewall",
+      "aliases": [
+        "firewall",
+        "security"
+      ]
+    },
+    {
+      "id": "gufw",
+      "name": "GUFW",
+      "source": "apt",
+      "package": "gufw",
+      "category": "utilities",
+      "description": "Graphical firewall manager",
+      "aliases": [
+        "firewall",
+        "security"
+      ]
+    },
+    {
+      "id": "openssh-server",
+      "name": "OpenSSH Server",
+      "source": "apt",
+      "package": "openssh-server",
+      "category": "utilities",
+      "description": "Remote shell access server",
+      "aliases": [
+        "ssh",
+        "remote",
+        "server"
+      ]
+    },
+    {
+      "id": "openssh-client",
+      "name": "OpenSSH Client",
+      "source": "apt",
+      "package": "openssh-client",
+      "category": "utilities",
+      "description": "SSH client tools",
+      "aliases": [
+        "ssh",
+        "remote"
+      ]
+    },
+    {
+      "id": "rsync",
+      "name": "rsync",
+      "source": "apt",
+      "package": "rsync",
+      "category": "utilities",
+      "description": "Fast incremental file copying",
+      "aliases": [
+        "sync",
+        "backup",
+        "copy"
+      ]
+    },
+    {
+      "id": "rclone",
+      "name": "rclone",
+      "source": "apt",
+      "package": "rclone",
+      "category": "utilities",
+      "description": "Sync files with cloud storage",
+      "aliases": [
+        "cloud",
+        "sync",
+        "backup"
+      ]
+    },
+    {
+      "id": "trash-cli",
+      "name": "trash-cli",
+      "source": "apt",
+      "package": "trash-cli",
+      "category": "utilities",
+      "description": "Move files to trash from the terminal",
+      "aliases": [
+        "trash",
+        "delete"
+      ]
+    },
+    {
+      "id": "mc",
+      "name": "Midnight Commander",
+      "source": "apt",
+      "package": "mc",
+      "category": "utilities",
+      "description": "Classic two-pane file manager",
+      "aliases": [
+        "files",
+        "file manager"
+      ]
+    },
+    {
+      "id": "ranger",
+      "name": "ranger",
+      "source": "apt",
+      "package": "ranger",
+      "category": "utilities",
+      "description": "Terminal file manager with Vim keys",
+      "aliases": [
+        "files",
+        "file manager"
+      ]
+    },
+    {
+      "id": "nnn",
+      "name": "nnn",
+      "source": "apt",
+      "package": "nnn",
+      "category": "utilities",
+      "description": "Fast, minimal terminal file manager",
+      "aliases": [
+        "files",
+        "file manager"
+      ]
+    },
+    {
+      "id": "baobab",
+      "name": "Baobab",
+      "source": "apt",
+      "package": "baobab",
+      "category": "utilities",
+      "description": "Disk usage analyzer",
+      "aliases": [
+        "disk",
+        "usage"
+      ]
+    },
+    {
+      "id": "qdirstat",
+      "name": "QDirStat",
+      "source": "apt",
+      "package": "qdirstat",
+      "category": "utilities",
+      "description": "Graphical disk usage analyzer",
+      "aliases": [
+        "disk",
+        "usage"
+      ]
+    },
+    {
+      "id": "gsmartcontrol",
+      "name": "GSmartControl",
+      "source": "apt",
+      "package": "gsmartcontrol",
+      "category": "utilities",
+      "description": "Inspect S.M.A.R.T. disk health",
+      "aliases": [
+        "disk",
+        "health",
+        "smart"
+      ]
+    },
+    {
+      "id": "lm-sensors",
+      "name": "lm-sensors",
+      "source": "apt",
+      "package": "lm-sensors",
+      "category": "utilities",
+      "description": "Hardware temperature and voltage sensors",
+      "aliases": [
+        "temperature",
+        "fan",
+        "sensors"
+      ]
+    },
+    {
+      "id": "psensor",
+      "name": "Psensor",
+      "source": "apt",
+      "package": "psensor",
+      "category": "utilities",
+      "description": "Graphical hardware temperature monitor",
+      "aliases": [
+        "temperature",
+        "fan",
+        "monitor"
+      ]
+    },
+    {
+      "id": "hardinfo",
+      "name": "HardInfo",
+      "source": "apt",
+      "package": "hardinfo",
+      "category": "utilities",
+      "description": "System information and benchmarks",
+      "aliases": [
+        "system",
+        "hardware"
+      ]
+    },
+    {
+      "id": "cpu-x",
+      "name": "CPU-X",
+      "source": "apt",
+      "package": "cpu-x",
+      "category": "utilities",
+      "description": "CPU and hardware information",
+      "aliases": [
+        "cpu",
+        "hardware",
+        "system"
+      ]
+    },
+    {
+      "id": "inxi",
+      "name": "inxi",
+      "source": "apt",
+      "package": "inxi",
+      "category": "utilities",
+      "description": "Command-line system information",
+      "aliases": [
+        "system",
+        "hardware"
+      ]
+    },
+    {
+      "id": "lshw",
+      "name": "lshw",
+      "source": "apt",
+      "package": "lshw",
+      "category": "utilities",
+      "description": "Detailed hardware information",
+      "aliases": [
+        "hardware",
+        "system"
+      ]
+    },
+    {
+      "id": "testdisk",
+      "name": "TestDisk",
+      "source": "apt",
+      "package": "testdisk",
+      "category": "utilities",
+      "description": "Recover lost partitions and files",
+      "aliases": [
+        "recovery",
+        "partition",
+        "disk"
+      ]
+    },
+    {
+      "id": "gddrescue",
+      "name": "ddrescue",
+      "source": "apt",
+      "package": "gddrescue",
+      "category": "utilities",
+      "description": "Data recovery tool for failing disks",
+      "aliases": [
+        "recovery",
+        "disk"
+      ]
+    },
+    {
+      "id": "caffeine",
+      "name": "Caffeine",
+      "source": "apt",
+      "package": "caffeine",
+      "category": "utilities",
+      "description": "Prevent the screen from sleeping",
+      "aliases": [
+        "screen",
+        "sleep"
+      ]
+    },
+    {
+      "id": "redshift",
+      "name": "Redshift",
+      "source": "apt",
+      "package": "redshift",
+      "category": "utilities",
+      "description": "Adjust screen color temperature",
+      "aliases": [
+        "night light",
+        "screen"
+      ]
+    },
+    {
+      "id": "flameshot",
+      "name": "Flameshot",
+      "source": "apt",
+      "package": "flameshot",
+      "category": "utilities",
+      "description": "Screenshot and annotation tool",
+      "aliases": [
+        "screenshot",
+        "capture"
+      ]
+    },
+    {
+      "id": "shutter",
+      "name": "Shutter",
+      "source": "apt",
+      "package": "shutter",
+      "category": "utilities",
+      "description": "Feature-rich screenshot tool",
+      "aliases": [
+        "screenshot",
+        "capture"
+      ]
+    },
+    {
+      "id": "peek",
+      "name": "Peek",
+      "source": "apt",
+      "package": "peek",
+      "category": "utilities",
+      "description": "Record short screen GIFs",
+      "aliases": [
+        "recording",
+        "gif",
+        "screen"
+      ]
+    },
+    {
+      "id": "copyq",
+      "name": "CopyQ",
+      "source": "apt",
+      "package": "copyq",
+      "category": "utilities",
+      "description": "Clipboard manager with history",
+      "aliases": [
+        "clipboard",
+        "history"
+      ]
+    },
+    {
+      "id": "barrier",
+      "name": "Barrier",
+      "source": "apt",
+      "package": "barrier",
+      "category": "utilities",
+      "description": "Share keyboard and mouse across machines",
+      "aliases": [
+        "kvm",
+        "keyboard",
+        "mouse"
+      ]
+    },
+    {
+      "id": "nmap",
+      "name": "Nmap",
+      "source": "apt",
+      "package": "nmap",
+      "category": "cyber",
+      "description": "Network discovery and port scanner",
+      "aliases": [
+        "scanning",
+        "port",
+        "network"
+      ]
+    },
+    {
+      "id": "zenmap",
+      "name": "Zenmap",
+      "source": "apt",
+      "package": "zenmap",
+      "category": "cyber",
+      "description": "Graphical Nmap front-end",
+      "aliases": [
+        "nmap",
+        "scanning",
+        "network"
+      ]
+    },
+    {
+      "id": "wireshark",
+      "name": "Wireshark",
+      "source": "apt",
+      "package": "wireshark",
+      "category": "cyber",
+      "description": "Network protocol analyzer",
+      "aliases": [
+        "packet",
+        "network",
+        "capture"
+      ]
+    },
+    {
+      "id": "tshark",
+      "name": "tshark",
+      "source": "apt",
+      "package": "tshark",
+      "category": "cyber",
+      "description": "Terminal network protocol analyzer",
+      "aliases": [
+        "wireshark",
+        "packet",
+        "network"
+      ]
+    },
+    {
+      "id": "tcpdump",
+      "name": "tcpdump",
+      "source": "apt",
+      "package": "tcpdump",
+      "category": "cyber",
+      "description": "Command-line packet capture",
+      "aliases": [
+        "packet",
+        "network",
+        "capture"
+      ]
+    },
+    {
+      "id": "netcat-openbsd",
+      "name": "Netcat",
+      "source": "apt",
+      "package": "netcat-openbsd",
+      "category": "cyber",
+      "description": "Swiss-army knife for TCP/IP",
+      "aliases": [
+        "nc",
+        "network",
+        "tcp"
+      ]
+    },
+    {
+      "id": "socat",
+      "name": "Socat",
+      "source": "apt",
+      "package": "socat",
+      "category": "cyber",
+      "description": "Multipurpose relay for data streams",
+      "aliases": [
+        "network",
+        "relay"
+      ]
+    },
+    {
+      "id": "masscan",
+      "name": "Masscan",
+      "source": "apt",
+      "package": "masscan",
+      "category": "cyber",
+      "description": "Very fast port scanner",
+      "aliases": [
+        "scanning",
+        "port",
+        "network"
+      ]
+    },
+    {
+      "id": "nikto",
+      "name": "Nikto",
+      "source": "apt",
+      "package": "nikto",
+      "category": "cyber",
+      "description": "Web server vulnerability scanner",
+      "aliases": [
+        "web",
+        "scanning",
+        "vulnerability"
+      ]
+    },
+    {
+      "id": "whatweb",
+      "name": "WhatWeb",
+      "source": "apt",
+      "package": "whatweb",
+      "category": "cyber",
+      "description": "Web technology fingerprinting",
+      "aliases": [
+        "web",
+        "recon"
+      ]
+    },
+    {
+      "id": "dirb",
+      "name": "dirb",
+      "source": "apt",
+      "package": "dirb",
+      "category": "cyber",
+      "description": "Web content scanner",
+      "aliases": [
+        "web",
+        "scanning",
+        "directory"
+      ]
+    },
+    {
+      "id": "gobuster",
+      "name": "Gobuster",
+      "source": "apt",
+      "package": "gobuster",
+      "category": "cyber",
+      "description": "Directory and DNS brute-forcer",
+      "aliases": [
+        "web",
+        "scanning",
+        "dns"
+      ]
+    },
+    {
+      "id": "ffuf",
+      "name": "ffuf",
+      "source": "apt",
+      "package": "ffuf",
+      "category": "cyber",
+      "description": "Fast web fuzzer",
+      "aliases": [
+        "fuzz",
+        "web",
+        "scanning"
+      ]
+    },
+    {
+      "id": "sqlmap",
+      "name": "SQLMap",
+      "source": "apt",
+      "package": "sqlmap",
+      "category": "cyber",
+      "description": "Automatic SQL injection tool",
+      "aliases": [
+        "sql",
+        "injection",
+        "web"
+      ]
+    },
+    {
+      "id": "hydra",
+      "name": "Hydra",
+      "source": "apt",
+      "package": "hydra",
+      "category": "cyber",
+      "description": "Network login cracker",
+      "aliases": [
+        "brute force",
+        "password",
+        "login"
+      ]
+    },
+    {
+      "id": "john",
+      "name": "John the Ripper",
+      "source": "apt",
+      "package": "john",
+      "category": "cyber",
+      "description": "Password cracker",
+      "aliases": [
+        "password",
+        "cracking",
+        "john"
+      ]
+    },
+    {
+      "id": "hashcat",
+      "name": "Hashcat",
+      "source": "apt",
+      "package": "hashcat",
+      "category": "cyber",
+      "description": "GPU-accelerated password recovery",
+      "aliases": [
+        "password",
+        "cracking",
+        "gpu"
+      ]
+    },
+    {
+      "id": "aircrack-ng",
+      "name": "Aircrack-ng",
+      "source": "apt",
+      "package": "aircrack-ng",
+      "category": "wireless",
+      "description": "Wi-Fi security auditing suite",
+      "aliases": [
+        "wifi",
+        "wireless",
+        "audit"
+      ]
+    },
+    {
+      "id": "bettercap",
+      "name": "Bettercap",
+      "source": "apt",
+      "package": "bettercap",
+      "category": "cyber",
+      "description": "Swiss-army knife for network attacks",
+      "aliases": [
+        "mitm",
+        "network",
+        "wifi"
+      ]
+    },
+    {
+      "id": "ettercap-graphical",
+      "name": "Ettercap",
+      "source": "apt",
+      "package": "ettercap-graphical",
+      "category": "cyber",
+      "description": "MITM attack suite",
+      "aliases": [
+        "mitm",
+        "network",
+        "sniffing"
+      ]
+    },
+    {
+      "id": "mitmproxy",
+      "name": "mitmproxy",
+      "source": "apt",
+      "package": "mitmproxy",
+      "category": "cyber",
+      "description": "Interactive HTTPS proxy",
+      "aliases": [
+        "proxy",
+        "https",
+        "mitm"
+      ]
+    },
+    {
+      "id": "radare2",
+      "name": "Radare2",
+      "source": "apt",
+      "package": "radare2",
+      "category": "cyber",
+      "description": "Reverse engineering framework",
+      "aliases": [
+        "reverse",
+        "binary",
+        "debugger"
+      ]
+    },
+    {
+      "id": "binwalk",
+      "name": "Binwalk",
+      "source": "apt",
+      "package": "binwalk",
+      "category": "cyber",
+      "description": "Firmware analysis and extraction",
+      "aliases": [
+        "firmware",
+        "reverse"
+      ]
+    },
+    {
+      "id": "foremost",
+      "name": "Foremost",
+      "source": "apt",
+      "package": "foremost",
+      "category": "cyber",
+      "description": "File carving and recovery",
+      "aliases": [
+        "forensics",
+        "recovery"
+      ]
+    },
+    {
+      "id": "sleuthkit",
+      "name": "Sleuth Kit",
+      "source": "apt",
+      "package": "sleuthkit",
+      "category": "cyber",
+      "description": "Forensic analysis tools",
+      "aliases": [
+        "forensics",
+        "disk"
+      ]
+    },
+    {
+      "id": "yara",
+      "name": "YARA",
+      "source": "apt",
+      "package": "yara",
+      "category": "cyber",
+      "description": "Pattern matching for malware research",
+      "aliases": [
+        "malware",
+        "forensics"
+      ]
+    },
+    {
+      "id": "clamav",
+      "name": "ClamAV",
+      "source": "apt",
+      "package": "clamav",
+      "category": "cyber",
+      "description": "Open-source antivirus engine",
+      "aliases": [
+        "antivirus",
+        "malware"
+      ]
+    },
+    {
+      "id": "chkrootkit",
+      "name": "chkrootkit",
+      "source": "apt",
+      "package": "chkrootkit",
+      "category": "cyber",
+      "description": "Rootkit detector",
+      "aliases": [
+        "rootkit",
+        "malware"
+      ]
+    },
+    {
+      "id": "rkhunter",
+      "name": "rkhunter",
+      "source": "apt",
+      "package": "rkhunter",
+      "category": "cyber",
+      "description": "Rootkit and malware scanner",
+      "aliases": [
+        "rootkit",
+        "malware"
+      ]
+    },
+    {
+      "id": "lynis",
+      "name": "Lynis",
+      "source": "apt",
+      "package": "lynis",
+      "category": "cyber",
+      "description": "Security auditing tool",
+      "aliases": [
+        "audit",
+        "hardening"
+      ]
+    },
+    {
+      "id": "aide",
+      "name": "AIDE",
+      "source": "apt",
+      "package": "aide",
+      "category": "cyber",
+      "description": "File integrity checker",
+      "aliases": [
+        "integrity",
+        "forensics"
+      ]
+    },
+    {
+      "id": "fail2ban",
+      "name": "Fail2ban",
+      "source": "apt",
+      "package": "fail2ban",
+      "category": "cyber",
+      "description": "Ban hosts that fail authentication",
+      "aliases": [
+        "auth",
+        "intrusion",
+        "server"
+      ]
+    },
+    {
+      "id": "tor",
+      "name": "Tor",
+      "source": "apt",
+      "package": "tor",
+      "category": "cyber",
+      "description": "Anonymity network",
+      "aliases": [
+        "anonymity",
+        "privacy",
+        "proxy"
+      ]
+    },
+    {
+      "id": "proxychains4",
+      "name": "proxychains",
+      "source": "apt",
+      "package": "proxychains4",
+      "category": "cyber",
+      "description": "Route connections through proxies",
+      "aliases": [
+        "proxy",
+        "tunnel"
+      ]
+    },
+    {
+      "id": "openvpn",
+      "name": "OpenVPN",
+      "source": "apt",
+      "package": "openvpn",
+      "category": "cyber",
+      "description": "VPN client and server",
+      "aliases": [
+        "vpn",
+        "network"
+      ]
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard",
+      "source": "apt",
+      "package": "wireguard",
+      "category": "cyber",
+      "description": "Modern, fast VPN",
+      "aliases": [
+        "vpn",
+        "network"
+      ]
+    },
+    {
+      "id": "macchanger",
+      "name": "macchanger",
+      "source": "apt",
+      "package": "macchanger",
+      "category": "wireless",
+      "description": "Change network MAC addresses",
+      "aliases": [
+        "mac",
+        "network",
+        "privacy"
+      ]
+    },
+    {
+      "id": "steam-installer",
+      "name": "Steam",
+      "source": "apt",
+      "package": "steam-installer",
+      "category": "gaming",
+      "description": "Steam game platform",
+      "aliases": [
+        "gaming",
+        "valve",
+        "games"
+      ]
+    },
+    {
+      "id": "lutris",
+      "name": "Lutris",
+      "source": "apt",
+      "package": "lutris",
+      "category": "gaming",
+      "description": "Game manager for Linux",
+      "aliases": [
+        "gaming",
+        "wine",
+        "games"
+      ]
+    },
+    {
+      "id": "wine",
+      "name": "Wine",
+      "source": "apt",
+      "package": "wine",
+      "category": "gaming",
+      "description": "Run Windows applications on Linux",
+      "aliases": [
+        "windows",
+        "gaming"
+      ]
+    },
+    {
+      "id": "winetricks",
+      "name": "Winetricks",
+      "source": "apt",
+      "package": "winetricks",
+      "category": "gaming",
+      "description": "Helper scripts for Wine",
+      "aliases": [
+        "wine",
+        "windows"
+      ]
+    },
+    {
+      "id": "playonlinux",
+      "name": "PlayOnLinux",
+      "source": "apt",
+      "package": "playonlinux",
+      "category": "gaming",
+      "description": "GUI for managing Wine prefixes",
+      "aliases": [
+        "wine",
+        "windows",
+        "gaming"
+      ]
+    },
+    {
+      "id": "gamemode",
+      "name": "GameMode",
+      "source": "apt",
+      "package": "gamemode",
+      "category": "gaming",
+      "description": "Optimize system performance for games",
+      "aliases": [
+        "gaming",
+        "performance"
+      ]
+    },
+    {
+      "id": "mangohud",
+      "name": "MangoHud",
+      "source": "apt",
+      "package": "mangohud",
+      "category": "gaming",
+      "description": "Vulkan/OpenGL performance overlay",
+      "aliases": [
+        "gaming",
+        "overlay",
+        "fps"
+      ]
+    },
+    {
+      "id": "goverlay",
+      "name": "GOverlay",
+      "source": "apt",
+      "package": "goverlay",
+      "category": "gaming",
+      "description": "GUI for MangoHud and vkBasalt",
+      "aliases": [
+        "gaming",
+        "overlay"
+      ]
+    },
+    {
+      "id": "0ad",
+      "name": "0 A.D.",
+      "source": "apt",
+      "package": "0ad",
+      "category": "gaming",
+      "description": "Free ancient warfare RTS",
+      "aliases": [
+        "rts",
+        "strategy",
+        "game"
+      ]
+    },
+    {
+      "id": "supertuxkart",
+      "name": "SuperTuxKart",
+      "source": "apt",
+      "package": "supertuxkart",
+      "category": "gaming",
+      "description": "Arcade kart racer",
+      "aliases": [
+        "racing",
+        "game",
+        "mario kart"
+      ]
+    },
+    {
+      "id": "wesnoth",
+      "name": "Battle for Wesnoth",
+      "source": "apt",
+      "package": "wesnoth",
+      "category": "gaming",
+      "description": "Turn-based fantasy strategy",
+      "aliases": [
+        "strategy",
+        "game"
+      ]
+    },
+    {
+      "id": "minetest",
+      "name": "Minetest",
+      "source": "apt",
+      "package": "minetest",
+      "category": "gaming",
+      "description": "Open-source voxel sandbox game",
+      "aliases": [
+        "minecraft",
+        "sandbox",
+        "game"
+      ]
+    },
+    {
+      "id": "teeworlds",
+      "name": "Teeworlds",
+      "source": "apt",
+      "package": "teeworlds",
+      "category": "gaming",
+      "description": "Fast-paced 2D multiplayer shooter",
+      "aliases": [
+        "shooter",
+        "game",
+        "multiplayer"
+      ]
+    },
+    {
+      "id": "openarena",
+      "name": "OpenArena",
+      "source": "apt",
+      "package": "openarena",
+      "category": "gaming",
+      "description": "Quake III-style arena shooter",
+      "aliases": [
+        "fps",
+        "shooter",
+        "game"
+      ]
+    },
+    {
+      "id": "sauerbraten",
+      "name": "Sauerbraten",
+      "source": "apt",
+      "package": "sauerbraten",
+      "category": "gaming",
+      "description": "Fast-paced arena FPS",
+      "aliases": [
+        "fps",
+        "shooter",
+        "game"
+      ]
+    },
+    {
+      "id": "extremetuxracer",
+      "name": "Extreme Tux Racer",
+      "source": "apt",
+      "package": "extremetuxracer",
+      "category": "gaming",
+      "description": "Downhill penguin racing",
+      "aliases": [
+        "racing",
+        "game"
+      ]
+    },
+    {
+      "id": "neverball",
+      "name": "Neverball",
+      "source": "apt",
+      "package": "neverball",
+      "category": "gaming",
+      "description": "Tilt-the-floor arcade game",
+      "aliases": [
+        "arcade",
+        "game"
+      ]
+    },
+    {
+      "id": "cataclysm-dda-sdl",
+      "name": "Cataclysm: DDA",
+      "source": "apt",
+      "package": "cataclysm-dda-sdl",
+      "category": "gaming",
+      "description": "Post-apocalyptic survival roguelike",
+      "aliases": [
+        "roguelike",
+        "survival",
+        "game"
+      ]
+    },
+    {
+      "id": "nethack-console",
+      "name": "NetHack",
+      "source": "apt",
+      "package": "nethack-console",
+      "category": "gaming",
+      "description": "Classic dungeon crawler",
+      "aliases": [
+        "roguelike",
+        "game"
+      ]
+    },
+    {
+      "id": "crawl",
+      "name": "Dungeon Crawl",
+      "source": "apt",
+      "package": "crawl",
+      "category": "gaming",
+      "description": "Roguelike dungeon crawler",
+      "aliases": [
+        "roguelike",
+        "game"
+      ]
+    },
+    {
+      "id": "angband",
+      "name": "Angband",
+      "source": "apt",
+      "package": "angband",
+      "category": "gaming",
+      "description": "Classic roguelike",
+      "aliases": [
+        "roguelike",
+        "game"
+      ]
+    },
+    {
+      "id": "retroarch",
+      "name": "RetroArch",
+      "source": "apt",
+      "package": "retroarch",
+      "category": "gaming",
+      "description": "All-in-one emulator front-end",
+      "aliases": [
+        "emulator",
+        "retro",
+        "games"
+      ]
+    },
+    {
+      "id": "mgba-qt",
+      "name": "mGBA",
+      "source": "apt",
+      "package": "mgba-qt",
+      "category": "gaming",
+      "description": "Game Boy Advance emulator",
+      "aliases": [
+        "emulator",
+        "gba",
+        "nintendo"
+      ]
+    },
+    {
+      "id": "mupen64plus-qt",
+      "name": "Mupen64Plus",
+      "source": "apt",
+      "package": "mupen64plus-qt",
+      "category": "gaming",
+      "description": "Nintendo 64 emulator",
+      "aliases": [
+        "emulator",
+        "n64",
+        "nintendo"
+      ]
+    },
+    {
+      "id": "desmume",
+      "name": "DeSmuME",
+      "source": "apt",
+      "package": "desmume",
+      "category": "gaming",
+      "description": "Nintendo DS emulator",
+      "aliases": [
+        "emulator",
+        "nds",
+        "nintendo"
+      ]
+    },
+    {
+      "id": "qemu-system-x86",
+      "name": "QEMU/KVM",
+      "source": "apt",
+      "package": "qemu-system-x86",
+      "category": "virtualization",
+      "description": "Full machine virtualization",
+      "aliases": [
+        "kvm",
+        "vm",
+        "virtual machine"
+      ]
+    },
+    {
+      "id": "virt-manager",
+      "name": "virt-manager",
+      "source": "apt",
+      "package": "virt-manager",
+      "category": "virtualization",
+      "description": "Desktop UI for KVM/QEMU",
+      "aliases": [
+        "kvm",
+        "vm",
+        "virtual machine",
+        "virt"
+      ]
+    },
+    {
+      "id": "gnome-boxes",
+      "name": "GNOME Boxes",
+      "source": "apt",
+      "package": "gnome-boxes",
+      "category": "virtualization",
+      "description": "Simple virtual machines",
+      "aliases": [
+        "vm",
+        "virtual machine"
+      ]
+    },
+    {
+      "id": "virtualbox",
+      "name": "VirtualBox",
+      "source": "apt",
+      "package": "virtualbox",
+      "category": "virtualization",
+      "description": "Desktop virtualization",
+      "aliases": [
+        "vm",
+        "virtual machine"
+      ]
+    },
+    {
+      "id": "distrobox",
+      "name": "Distrobox",
+      "source": "apt",
+      "package": "distrobox",
+      "category": "containers",
+      "description": "Run any Linux distro in a container",
+      "aliases": [
+        "container",
+        "distro"
+      ]
+    },
+    {
+      "id": "lxc",
+      "name": "LXC",
+      "source": "apt",
+      "package": "lxc",
+      "category": "containers",
+      "description": "Linux containers",
+      "aliases": [
+        "containers",
+        "lxd"
+      ]
+    },
+    {
+      "id": "incus",
+      "name": "Incus",
+      "source": "apt",
+      "package": "incus",
+      "category": "containers",
+      "description": "System container and VM manager",
+      "aliases": [
+        "containers",
+        "lxd",
+        "vm"
+      ]
+    },
+    {
+      "id": "cockpit",
+      "name": "Cockpit",
+      "source": "apt",
+      "package": "cockpit",
+      "category": "virtualization",
+      "description": "Web-based system management",
+      "aliases": [
+        "server",
+        "admin",
+        "web"
+      ]
+    },
+    {
+      "id": "stellarium",
+      "name": "Stellarium",
+      "source": "apt",
+      "package": "stellarium",
+      "category": "education",
+      "description": "Realistic planetarium",
+      "aliases": [
+        "space",
+        "astronomy",
+        "stars"
+      ]
+    },
+    {
+      "id": "kstars",
+      "name": "KStars",
+      "source": "apt",
+      "package": "kstars",
+      "category": "education",
+      "description": "Desktop planetarium",
+      "aliases": [
+        "space",
+        "astronomy",
+        "stars"
+      ]
+    },
+    {
+      "id": "openscad",
+      "name": "OpenSCAD",
+      "source": "apt",
+      "package": "openscad",
+      "category": "education",
+      "description": "Programmable 3D CAD",
+      "aliases": [
+        "cad",
+        "3d"
+      ]
+    },
+    {
+      "id": "kicad",
+      "name": "KiCad",
+      "source": "apt",
+      "package": "kicad",
+      "category": "education",
+      "description": "Electronics design automation",
+      "aliases": [
+        "pcb",
+        "electronics",
+        "circuit"
+      ]
+    },
+    {
+      "id": "fritzing",
+      "name": "Fritzing",
+      "source": "apt",
+      "package": "fritzing",
+      "category": "education",
+      "description": "Breadboard and PCB designer",
+      "aliases": [
+        "pcb",
+        "electronics",
+        "arduino"
+      ]
+    },
+    {
+      "id": "arduino",
+      "name": "Arduino IDE",
+      "source": "apt",
+      "package": "arduino",
+      "category": "education",
+      "description": "Arduino microcontroller IDE",
+      "aliases": [
+        "microcontroller",
+        "electronics"
+      ]
+    },
+    {
+      "id": "gnuradio",
+      "name": "GNU Radio",
+      "source": "apt",
+      "package": "gnuradio",
+      "category": "education",
+      "description": "Software-defined radio toolkit",
+      "aliases": [
+        "sdr",
+        "radio"
+      ]
+    },
+    {
+      "id": "octave",
+      "name": "GNU Octave",
+      "source": "apt",
+      "package": "octave",
+      "category": "education",
+      "description": "MATLAB-like numerical computing",
+      "aliases": [
+        "matlab",
+        "math"
+      ]
+    },
+    {
+      "id": "scilab",
+      "name": "Scilab",
+      "source": "apt",
+      "package": "scilab",
+      "category": "education",
+      "description": "Numerical computation package",
+      "aliases": [
+        "math"
+      ]
+    },
+    {
+      "id": "maxima",
+      "name": "Maxima",
+      "source": "apt",
+      "package": "maxima",
+      "category": "education",
+      "description": "Computer algebra system",
+      "aliases": [
+        "math",
+        "algebra"
+      ]
+    },
+    {
+      "id": "wxmaxima",
+      "name": "wxMaxima",
+      "source": "apt",
+      "package": "wxmaxima",
+      "category": "education",
+      "description": "GUI for Maxima",
+      "aliases": [
+        "math",
+        "algebra"
+      ]
+    },
+    {
+      "id": "geogebra",
+      "name": "GeoGebra",
+      "source": "apt",
+      "package": "geogebra",
+      "category": "education",
+      "description": "Math tools for learning",
+      "aliases": [
+        "math",
+        "geometry"
+      ]
+    },
+    {
+      "id": "kalzium",
+      "name": "Kalzium",
+      "source": "apt",
+      "package": "kalzium",
+      "category": "education",
+      "description": "Periodic table and chemistry tools",
+      "aliases": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "avogadro",
+      "name": "Avogadro",
+      "source": "apt",
+      "package": "avogadro",
+      "category": "education",
+      "description": "Molecular editor and visualizer",
+      "aliases": [
+        "chemistry",
+        "molecule"
+      ]
+    },
+    {
+      "id": "veusz",
+      "name": "Veusz",
+      "source": "apt",
+      "package": "veusz",
+      "category": "education",
+      "description": "Scientific plotting",
+      "aliases": [
+        "plot",
+        "science"
+      ]
+    },
+    {
+      "id": "gnuplot",
+      "name": "Gnuplot",
+      "source": "apt",
+      "package": "gnuplot",
+      "category": "education",
+      "description": "Command-driven plotting",
+      "aliases": [
+        "plot",
+        "graph",
+        "science"
+      ]
+    },
+    {
+      "id": "labplot",
+      "name": "LabPlot",
+      "source": "apt",
+      "package": "labplot",
+      "category": "education",
+      "description": "Data analysis and plotting",
+      "aliases": [
+        "plot",
+        "science"
+      ]
+    },
+    {
+      "id": "marble",
+      "name": "Marble",
+      "source": "apt",
+      "package": "marble",
+      "category": "education",
+      "description": "Virtual globe and atlas",
+      "aliases": [
+        "maps",
+        "geography",
+        "globe"
+      ]
+    },
+    {
+      "id": "paraview",
+      "name": "ParaView",
+      "source": "apt",
+      "package": "paraview",
+      "category": "education",
+      "description": "Scientific data visualization",
+      "aliases": [
+        "visualization",
+        "science"
+      ]
+    },
+    {
+      "id": "gramps",
+      "name": "Gramps",
+      "source": "apt",
+      "package": "gramps",
+      "category": "education",
+      "description": "Genealogy research",
+      "aliases": [
+        "family tree",
+        "genealogy"
+      ]
+    },
+    {
+      "id": "musescore3",
+      "name": "MuseScore",
+      "source": "apt",
+      "package": "musescore3",
+      "category": "education",
+      "description": "Create, play and print sheet music",
+      "aliases": [
+        "music",
+        "sheet music",
+        "notation"
+      ]
+    },
+    {
+      "id": "tuxtype",
+      "name": "Tux Typing",
+      "source": "apt",
+      "package": "tuxtype",
+      "category": "education",
+      "description": "Typing tutor for kids",
+      "aliases": [
+        "typing",
+        "kids",
+        "learning"
+      ]
+    },
+    {
+      "id": "gcompris-qt",
+      "name": "GCompris",
+      "source": "apt",
+      "package": "gcompris-qt",
+      "category": "education",
+      "description": "Educational activities for kids",
+      "aliases": [
+        "kids",
+        "learning",
+        "education"
+      ]
+    },
+    {
+      "id": "unzip",
+      "name": "Unzip",
+      "source": "apt",
+      "package": "unzip",
+      "category": "essentials",
+      "description": "Extract .zip archives",
+      "aliases": [
+        "zip",
+        "archive"
+      ]
+    },
+    {
+      "id": "zip",
+      "name": "Zip",
+      "source": "apt",
+      "package": "zip",
+      "category": "essentials",
+      "description": "Create compressed .zip archives",
+      "aliases": [
+        "compress",
+        "archive"
+      ]
+    },
+    {
+      "id": "nano",
+      "name": "Nano",
+      "source": "apt",
+      "package": "nano",
+      "category": "essentials",
+      "description": "Small, friendly terminal text editor",
+      "aliases": [
+        "editor"
+      ]
+    },
+    {
+      "id": "less",
+      "name": "Less",
+      "source": "apt",
+      "package": "less",
+      "category": "essentials",
+      "description": "Scroll through files and command output",
+      "aliases": [
+        "pager"
+      ]
+    },
+    {
+      "id": "pciutils",
+      "name": "PCI Utilities",
+      "source": "apt",
+      "package": "pciutils",
+      "category": "essentials",
+      "description": "Inspect PCI devices with lspci",
+      "aliases": [
+        "lspci",
+        "hardware"
+      ]
+    },
+    {
+      "id": "usbutils",
+      "name": "USB Utilities",
+      "source": "apt",
+      "package": "usbutils",
+      "category": "essentials",
+      "description": "Inspect USB devices with lsusb",
+      "aliases": [
+        "lsusb",
+        "hardware"
+      ]
+    },
+    {
+      "id": "lsof",
+      "name": "Lsof",
+      "source": "apt",
+      "package": "lsof",
+      "category": "essentials",
+      "description": "List open files and the processes using them",
+      "aliases": [
+        "files",
+        "processes"
+      ]
+    },
+    {
+      "id": "file",
+      "name": "File",
+      "source": "apt",
+      "package": "file",
+      "category": "essentials",
+      "description": "Identify file types from their contents",
+      "aliases": [
+        "mime"
+      ]
+    },
+    {
+      "id": "ca-certificates",
+      "name": "CA Certificates",
+      "source": "apt",
+      "package": "ca-certificates",
+      "category": "essentials",
+      "description": "Trusted TLS root certificates",
+      "aliases": [
+        "ssl",
+        "tls"
+      ]
+    },
+    {
+      "id": "software-properties-common",
+      "name": "Software Properties",
+      "source": "apt",
+      "package": "software-properties-common",
+      "category": "essentials",
+      "description": "Manage apt repositories",
+      "aliases": [
+        "ppa",
+        "repo"
+      ]
+    },
+    {
+      "id": "gnupg",
+      "name": "GnuPG",
+      "source": "apt",
+      "package": "gnupg",
+      "category": "essentials",
+      "description": "Encryption and signing with gpg",
+      "aliases": [
+        "gpg",
+        "crypto"
+      ]
+    },
+    {
+      "id": "lsb-release",
+      "name": "LSB Release",
+      "source": "apt",
+      "package": "lsb-release",
+      "category": "essentials",
+      "description": "Report the distribution codename",
+      "aliases": [
+        "distro",
+        "os"
+      ]
+    },
+    {
+      "id": "buildah",
+      "name": "Buildah",
+      "source": "apt",
+      "package": "buildah",
+      "category": "containers",
+      "description": "Build OCI container images without a daemon",
+      "aliases": [
+        "oci",
+        "images"
+      ]
+    },
+    {
+      "id": "skopeo",
+      "name": "Skopeo",
+      "source": "apt",
+      "package": "skopeo",
+      "category": "containers",
+      "description": "Inspect and copy container images",
+      "aliases": [
+        "oci",
+        "registry"
+      ]
+    },
+    {
+      "id": "nginx",
+      "name": "Nginx",
+      "source": "apt",
+      "package": "nginx",
+      "category": "networking",
+      "description": "High-performance web server and reverse proxy",
+      "aliases": [
+        "web",
+        "http"
+      ]
+    },
+    {
+      "id": "apache2",
+      "name": "Apache",
+      "source": "apt",
+      "package": "apache2",
+      "category": "networking",
+      "description": "The classic Apache HTTP server",
+      "aliases": [
+        "web",
+        "http"
+      ]
+    },
+    {
+      "id": "caddy",
+      "name": "Caddy",
+      "source": "apt",
+      "package": "caddy",
+      "category": "networking",
+      "description": "Web server with automatic HTTPS",
+      "aliases": [
+        "web",
+        "https"
+      ]
+    },
+    {
+      "id": "samba",
+      "name": "Samba",
+      "source": "apt",
+      "package": "samba",
+      "category": "networking",
+      "description": "File sharing with Windows networks",
+      "aliases": [
+        "smb",
+        "files"
+      ]
+    },
+    {
+      "id": "nfs-kernel-server",
+      "name": "NFS Server",
+      "source": "apt",
+      "package": "nfs-kernel-server",
+      "category": "networking",
+      "description": "Export directories over NFS",
+      "aliases": [
+        "nfs",
+        "files"
+      ]
+    },
+    {
+      "id": "dnsmasq",
+      "name": "DNSMasq",
+      "source": "apt",
+      "package": "dnsmasq",
+      "category": "networking",
+      "description": "Lightweight DNS and DHCP server",
+      "aliases": [
+        "dns",
+        "dhcp"
+      ]
+    },
+    {
+      "id": "iptables",
+      "name": "iptables",
+      "source": "apt",
+      "package": "iptables",
+      "category": "networking",
+      "description": "Classic packet filtering firewall",
+      "aliases": [
+        "firewall",
+        "nat"
+      ]
+    },
+    {
+      "id": "nftables",
+      "name": "nftables",
+      "source": "apt",
+      "package": "nftables",
+      "category": "networking",
+      "description": "Modern Linux packet filtering",
+      "aliases": [
+        "firewall",
+        "nft"
+      ]
+    },
+    {
+      "id": "iperf3",
+      "name": "Iperf3",
+      "source": "apt",
+      "package": "iperf3",
+      "category": "networking",
+      "description": "Measure network throughput",
+      "aliases": [
+        "bandwidth",
+        "speed"
+      ]
+    },
+    {
+      "id": "net-tools",
+      "name": "Net Tools",
+      "source": "apt",
+      "package": "net-tools",
+      "category": "networking",
+      "description": "ifconfig, route, netstat and friends",
+      "aliases": [
+        "ifconfig",
+        "netstat",
+        "legacy"
+      ]
+    },
+    {
+      "id": "iftop",
+      "name": "Iftop",
+      "source": "apt",
+      "package": "iftop",
+      "category": "networking",
+      "description": "Live bandwidth usage by connection",
+      "aliases": [
+        "bandwidth",
+        "monitor"
+      ]
+    },
+    {
+      "id": "nload",
+      "name": "Nload",
+      "source": "apt",
+      "package": "nload",
+      "category": "networking",
+      "description": "Terminal network traffic monitor",
+      "aliases": [
+        "bandwidth",
+        "monitor"
+      ]
+    },
+    {
+      "id": "bmon",
+      "name": "Bmon",
+      "source": "apt",
+      "package": "bmon",
+      "category": "networking",
+      "description": "Bandwidth monitor with per-interface stats",
+      "aliases": [
+        "bandwidth",
+        "monitor"
+      ]
+    },
+    {
+      "id": "ethtool",
+      "name": "Ethtool",
+      "source": "apt",
+      "package": "ethtool",
+      "category": "networking",
+      "description": "Query and tune network interfaces",
+      "aliases": [
+        "nic",
+        "link"
+      ]
+    },
+    {
+      "id": "speedtest-cli",
+      "name": "Speedtest CLI",
+      "source": "apt",
+      "package": "speedtest-cli",
+      "category": "networking",
+      "description": "Measure internet speed from the terminal",
+      "aliases": [
+        "speed",
+        "ookla"
+      ]
+    },
+    {
+      "id": "avahi-daemon",
+      "name": "Avahi",
+      "source": "apt",
+      "package": "avahi-daemon",
+      "category": "networking",
+      "description": "Zero-configuration local network discovery",
+      "aliases": [
+        "mdns",
+        "zeroconf"
+      ]
+    },
+    {
+      "id": "mtr-tiny",
+      "name": "MTR",
+      "source": "apt",
+      "package": "mtr-tiny",
+      "category": "networking",
+      "description": "Traceroute and ping combined",
+      "aliases": [
+        "traceroute",
+        "latency"
+      ]
+    },
+    {
+      "id": "traceroute",
+      "name": "Traceroute",
+      "source": "apt",
+      "package": "traceroute",
+      "category": "networking",
+      "description": "Trace the path packets take",
+      "aliases": [
+        "route",
+        "network"
+      ]
+    },
+    {
+      "id": "smbclient",
+      "name": "SMB Client",
+      "source": "apt",
+      "package": "smbclient",
+      "category": "networking",
+      "description": "Talk to SMB/CIFS file shares",
+      "aliases": [
+        "samba",
+        "cifs"
+      ]
+    },
+    {
+      "id": "wifite",
+      "name": "Wifite",
+      "source": "apt",
+      "package": "wifite",
+      "category": "wireless",
+      "description": "Automated wireless attack wrapper",
+      "aliases": [
+        "wifi",
+        "wireless"
+      ]
+    },
+    {
+      "id": "reaver",
+      "name": "Reaver",
+      "source": "apt",
+      "package": "reaver",
+      "category": "wireless",
+      "description": "WPS brute-force attack tool",
+      "aliases": [
+        "wps",
+        "wireless"
+      ]
+    },
+    {
+      "id": "bully",
+      "name": "Bully",
+      "source": "apt",
+      "package": "bully",
+      "category": "wireless",
+      "description": "WPS brute-force with a different engine",
+      "aliases": [
+        "wps",
+        "wireless"
+      ]
+    },
+    {
+      "id": "cowpatty",
+      "name": "Cowpatty",
+      "source": "apt",
+      "package": "cowpatty",
+      "category": "wireless",
+      "description": "WPA pre-shared key cracking tool",
+      "aliases": [
+        "wpa",
+        "wireless"
+      ]
+    },
+    {
+      "id": "pixiewps",
+      "name": "Pixiewps",
+      "source": "apt",
+      "package": "pixiewps",
+      "category": "wireless",
+      "description": "Offline WPS pixie-dust attack",
+      "aliases": [
+        "wps",
+        "wireless"
+      ]
+    },
+    {
+      "id": "dnsrecon",
+      "name": "DNSRecon",
+      "source": "apt",
+      "package": "dnsrecon",
+      "category": "cyber",
+      "description": "DNS enumeration and zone transfer checks",
+      "aliases": [
+        "dns",
+        "recon"
+      ]
+    },
+    {
+      "id": "dnsenum",
+      "name": "DNSEnum",
+      "source": "apt",
+      "package": "dnsenum",
+      "category": "cyber",
+      "description": "Enumerate DNS records and subdomains",
+      "aliases": [
+        "dns",
+        "recon"
+      ]
+    },
+    {
+      "id": "fierce",
+      "name": "Fierce",
+      "source": "apt",
+      "package": "fierce",
+      "category": "cyber",
+      "description": "DNS reconnaissance and subdomain discovery",
+      "aliases": [
+        "dns",
+        "recon"
+      ]
+    },
+    {
+      "id": "wfuzz",
+      "name": "Wfuzz",
+      "source": "apt",
+      "package": "wfuzz",
+      "category": "cyber",
+      "description": "Web fuzzer for directories and parameters",
+      "aliases": [
+        "fuzz",
+        "web"
+      ]
+    },
+    {
+      "id": "yersinia",
+      "name": "Yersinia",
+      "source": "apt",
+      "package": "yersinia",
+      "category": "cyber",
+      "description": "Attack layer-2 network protocols",
+      "aliases": [
+        "layer2",
+        "network"
+      ]
+    },
+    {
+      "id": "arp-scan",
+      "name": "ARP Scan",
+      "source": "apt",
+      "package": "arp-scan",
+      "category": "cyber",
+      "description": "Discover hosts on the local network",
+      "aliases": [
+        "arp",
+        "recon"
+      ]
+    },
+    {
+      "id": "dsniff",
+      "name": "dsniff",
+      "source": "apt",
+      "package": "dsniff",
+      "category": "cyber",
+      "description": "Network auditing and credential sniffing",
+      "aliases": [
+        "sniff",
+        "audit"
+      ]
+    },
+    {
+      "id": "hping3",
+      "name": "Hping3",
+      "source": "apt",
+      "package": "hping3",
+      "category": "cyber",
+      "description": "Craft custom TCP/IP packets",
+      "aliases": [
+        "packet",
+        "network"
+      ]
+    },
+    {
+      "id": "ldap-utils",
+      "name": "LDAP Utils",
+      "source": "apt",
+      "package": "ldap-utils",
+      "category": "cyber",
+      "description": "Query and test LDAP directories",
+      "aliases": [
+        "ldap",
+        "enum"
+      ]
+    },
+    {
+      "id": "onesixtyone",
+      "name": "OneSixtyOne",
+      "source": "apt",
+      "package": "onesixtyone",
+      "category": "cyber",
+      "description": "Fast SNMP community string scanner",
+      "aliases": [
+        "snmp",
+        "recon"
+      ]
+    },
+    {
+      "id": "snmp",
+      "name": "SNMP",
+      "source": "apt",
+      "package": "snmp",
+      "category": "cyber",
+      "description": "SNMP query and trap tools",
+      "aliases": [
+        "snmp",
+        "network"
+      ]
+    },
+    {
+      "id": "snap:code",
+      "name": "Visual Studio Code",
+      "source": "snap",
+      "package": "code",
+      "category": "snap",
+      "description": "Code editing. Redefined.",
+      "aliases": [
+        "vscode",
+        "editor",
+        "ide"
+      ],
+      "classic": true
+    },
+    {
+      "id": "snap:slack",
+      "name": "Slack",
+      "source": "snap",
+      "package": "slack",
+      "category": "snap",
+      "description": "Team chat and collaboration",
+      "aliases": [
+        "chat",
+        "work"
+      ],
+      "classic": true
+    },
+    {
+      "id": "snap:discord",
+      "name": "Discord",
+      "source": "snap",
+      "package": "discord",
+      "category": "snap",
+      "description": "Voice, video and text chat",
+      "aliases": [
+        "chat",
+        "voice"
+      ]
+    },
+    {
+      "id": "snap:spotify",
+      "name": "Spotify",
+      "source": "snap",
+      "package": "spotify",
+      "category": "snap",
+      "description": "Music streaming",
+      "aliases": [
+        "music",
+        "audio"
+      ]
+    },
+    {
+      "id": "snap:obsidian",
+      "name": "Obsidian",
+      "source": "snap",
+      "package": "obsidian",
+      "category": "snap",
+      "description": "Markdown knowledge base and notes",
+      "aliases": [
+        "notes",
+        "markdown"
+      ]
+    },
+    {
+      "id": "snap:telegram-desktop",
+      "name": "Telegram",
+      "source": "snap",
+      "package": "telegram-desktop",
+      "category": "snap",
+      "description": "Fast, cloud-based messaging",
+      "aliases": [
+        "chat",
+        "messaging"
+      ]
+    },
+    {
+      "id": "snap:postman",
+      "name": "Postman",
+      "source": "snap",
+      "package": "postman",
+      "category": "snap",
+      "description": "API development and testing",
+      "aliases": [
+        "api",
+        "http"
+      ],
+      "classic": true
+    },
+    {
+      "id": "snap:bitwarden",
+      "name": "Bitwarden",
+      "source": "snap",
+      "package": "bitwarden",
+      "category": "snap",
+      "description": "Open-source password manager",
+      "aliases": [
+        "passwords",
+        "vault"
+      ]
+    },
+    {
+      "id": "cewl",
+      "name": "CeWL",
+      "source": "apt",
+      "package": "cewl",
+      "category": "arsenal",
+      "description": "Custom word list generator for web content",
+      "aliases": [
+        "wordlist",
+        "passwords"
+      ]
+    },
+    {
+      "id": "crunch",
+      "name": "Crunch",
+      "source": "apt",
+      "package": "crunch",
+      "category": "arsenal",
+      "description": "Flexible wordlist generator",
+      "aliases": [
+        "wordlist",
+        "passwords"
+      ]
+    },
+    {
+      "id": "dirsearch",
+      "name": "dirsearch",
+      "source": "apt",
+      "package": "dirsearch",
+      "category": "arsenal",
+      "description": "Web path and directory scanner",
+      "aliases": [
+        "web",
+        "fuzzing",
+        "dirs"
+      ]
+    },
+    {
+      "id": "dns2tcp",
+      "name": "dns2tcp",
+      "source": "apt",
+      "package": "dns2tcp",
+      "category": "arsenal",
+      "description": "TCP-over-DNS tunnel client and server",
+      "aliases": [
+        "dns",
+        "tunnel",
+        "exfil"
+      ]
+    },
+    {
+      "id": "gvm",
+      "name": "Greenbone GVM",
+      "source": "apt",
+      "package": "gvm",
+      "category": "arsenal",
+      "description": "Greenbone vulnerability management metapackage",
+      "aliases": [
+        "openvas",
+        "greenbone",
+        "vulnerability"
+      ],
+      "note": "Metapackage; Greenbone feed setup is required after install."
+    },
+    {
+      "id": "iodine",
+      "name": "iodine",
+      "source": "apt",
+      "package": "iodine",
+      "category": "arsenal",
+      "description": "IPv4 data tunneling over DNS",
+      "aliases": [
+        "dns",
+        "tunnel"
+      ]
+    },
+    {
+      "id": "medusa",
+      "name": "Medusa",
+      "source": "apt",
+      "package": "medusa",
+      "category": "arsenal",
+      "description": "Parallel, modular login brute-forcer",
+      "aliases": [
+        "bruteforce",
+        "passwords",
+        "login"
+      ]
+    },
+    {
+      "id": "nbtscan",
+      "name": "Nbtscan",
+      "source": "apt",
+      "package": "nbtscan",
+      "category": "arsenal",
+      "description": "NetBIOS name and service scanner",
+      "aliases": [
+        "netbios",
+        "smb",
+        "recon"
+      ]
+    },
+    {
+      "id": "ncrack",
+      "name": "Ncrack",
+      "source": "apt",
+      "package": "ncrack",
+      "category": "arsenal",
+      "description": "High-speed network authentication cracker",
+      "aliases": [
+        "bruteforce",
+        "passwords",
+        "rdp",
+        "ssh"
+      ]
+    },
+    {
+      "id": "netdiscover",
+      "name": "Netdiscover",
+      "source": "apt",
+      "package": "netdiscover",
+      "category": "arsenal",
+      "description": "ARP-based network address scanner",
+      "aliases": [
+        "arp",
+        "recon",
+        "discovery"
+      ],
+      "note": "Active discovery needs root and a network you are authorized to scan."
+    },
+    {
+      "id": "p0f",
+      "name": "p0f",
+      "source": "apt",
+      "package": "p0f",
+      "category": "arsenal",
+      "description": "Passive OS fingerprinting tool",
+      "aliases": [
+        "fingerprint",
+        "recon",
+        "passive"
+      ]
+    },
+    {
+      "id": "patator",
+      "name": "Patator",
+      "source": "apt",
+      "package": "patator",
+      "category": "arsenal",
+      "description": "Multi-purpose brute-force tool",
+      "aliases": [
+        "bruteforce",
+        "passwords",
+        "fuzzing"
+      ]
+    },
+    {
+      "id": "python3-impacket",
+      "name": "Impacket",
+      "source": "apt",
+      "package": "python3-impacket",
+      "category": "arsenal",
+      "description": "Python toolkit for network protocol attacks",
+      "aliases": [
+        "smb",
+        "kerberos",
+        "windows",
+        "impacket"
+      ],
+      "note": "Python library; import impacket from your own scripts."
+    },
+    {
+      "id": "python3-scapy",
+      "name": "Scapy",
+      "source": "apt",
+      "package": "python3-scapy",
+      "category": "arsenal",
+      "description": "Packet crafting, sniffing and network discovery library",
+      "aliases": [
+        "packets",
+        "scapy",
+        "network"
+      ],
+      "note": "Python library; use it from scripts and the Scapy shell."
+    },
+    {
+      "id": "sipvicious",
+      "name": "SIPVicious",
+      "source": "apt",
+      "package": "sipvicious",
+      "category": "arsenal",
+      "description": "SIP and VoIP security auditing tools",
+      "aliases": [
+        "voip",
+        "sip",
+        "audit"
+      ]
+    },
+    {
+      "id": "smbmap",
+      "name": "SMBMap",
+      "source": "apt",
+      "package": "smbmap",
+      "category": "arsenal",
+      "description": "SMB share enumeration and access tool",
+      "aliases": [
+        "smb",
+        "windows",
+        "enumeration"
+      ]
+    },
+    {
+      "id": "sshuttle",
+      "name": "sshuttle",
+      "source": "apt",
+      "package": "sshuttle",
+      "category": "arsenal",
+      "description": "Transparent VPN over SSH",
+      "aliases": [
+        "vpn",
+        "ssh",
+        "proxy"
+      ]
+    },
+    {
+      "id": "thc-ipv6",
+      "name": "THC-IPv6",
+      "source": "apt",
+      "package": "thc-ipv6",
+      "category": "arsenal",
+      "description": "IPv6 attack toolkit",
+      "aliases": [
+        "ipv6",
+        "network",
+        "attacks"
+      ]
+    },
+    {
+      "id": "wafw00f",
+      "name": "Wafw00f",
+      "source": "apt",
+      "package": "wafw00f",
+      "category": "arsenal",
+      "description": "Web application firewall fingerprinting",
+      "aliases": [
+        "waf",
+        "web",
+        "recon"
+      ]
+    },
+    {
+      "id": "wapiti",
+      "name": "Wapiti",
+      "source": "apt",
+      "package": "wapiti",
+      "category": "arsenal",
+      "description": "Web application vulnerability scanner",
+      "aliases": [
+        "web",
+        "scanner",
+        "vulnerability"
+      ]
+    },
+    {
+      "id": "zmap",
+      "name": "ZMap",
+      "source": "apt",
+      "package": "zmap",
+      "category": "arsenal",
+      "description": "Fast internet-wide network scanner",
+      "aliases": [
+        "scanner",
+        "network",
+        "recon"
+      ],
+      "note": "Raw-socket scanning usually needs root; only scan authorized ranges."
+    },
+    {
+      "id": "chirp",
+      "name": "CHIRP",
+      "source": "apt",
+      "package": "chirp",
+      "category": "wireless",
+      "description": "Configuration tool for amateur radios",
+      "aliases": [
+        "radio",
+        "ham",
+        "uv-5r"
+      ]
+    },
+    {
+      "id": "direwolf",
+      "name": "Dire Wolf",
+      "source": "apt",
+      "package": "direwolf",
+      "category": "wireless",
+      "description": "Soundcard TNC for APRS",
+      "aliases": [
+        "aprs",
+        "radio",
+        "packet"
+      ]
+    },
+    {
+      "id": "gpredict",
+      "name": "Gpredict",
+      "source": "apt",
+      "package": "gpredict",
+      "category": "wireless",
+      "description": "Satellite tracking and orbit prediction",
+      "aliases": [
+        "satellite",
+        "radio",
+        "space"
+      ]
+    },
+    {
+      "id": "gqrx-sdr",
+      "name": "Gqrx SDR",
+      "source": "apt",
+      "package": "gqrx-sdr",
+      "category": "wireless",
+      "description": "Software-defined radio receiver",
+      "aliases": [
+        "sdr",
+        "radio",
+        "receiver"
+      ],
+      "note": "Requires compatible SDR hardware."
+    },
+    {
+      "id": "hackrf",
+      "name": "HackRF",
+      "source": "apt",
+      "package": "hackrf",
+      "category": "wireless",
+      "description": "HackRF software-defined radio tools",
+      "aliases": [
+        "sdr",
+        "radio",
+        "hackrf"
+      ],
+      "note": "Requires HackRF or compatible SDR hardware."
+    },
+    {
+      "id": "hcxdumptool",
+      "name": "hcxdumptool",
+      "source": "apt",
+      "package": "hcxdumptool",
+      "category": "wireless",
+      "description": "Wi-Fi PMKID and handshake capture tool",
+      "aliases": [
+        "wifi",
+        "handshake",
+        "pmkid"
+      ],
+      "note": "Requires a monitor-mode capable Wi-Fi adapter."
+    },
+    {
+      "id": "hcxtools",
+      "name": "hcxtools",
+      "source": "apt",
+      "package": "hcxtools",
+      "category": "wireless",
+      "description": "Wi-Fi capture conversion for Hashcat and John",
+      "aliases": [
+        "wifi",
+        "hashcat",
+        "handshake"
+      ]
+    },
+    {
+      "id": "hostapd",
+      "name": "hostapd",
+      "source": "apt",
+      "package": "hostapd",
+      "category": "wireless",
+      "description": "Software access point and WPA authentication server",
+      "aliases": [
+        "wifi",
+        "access point",
+        "wpa"
+      ]
+    },
+    {
+      "id": "inspectrum",
+      "name": "Inspectrum",
+      "source": "apt",
+      "package": "inspectrum",
+      "category": "wireless",
+      "description": "Visualizer for captured radio signals",
+      "aliases": [
+        "sdr",
+        "signal",
+        "radio"
+      ]
+    },
+    {
+      "id": "iw",
+      "name": "iw",
+      "source": "apt",
+      "package": "iw",
+      "category": "wireless",
+      "description": "Linux wireless device configuration",
+      "aliases": [
+        "wifi",
+        "wireless",
+        "nl80211"
+      ]
+    },
+    {
+      "id": "mdk4",
+      "name": "MDK4",
+      "source": "apt",
+      "package": "mdk4",
+      "category": "wireless",
+      "description": "IEEE 802.11 wireless attack tool",
+      "aliases": [
+        "wifi",
+        "deauth",
+        "80211"
+      ],
+      "note": "Requires a monitor-mode capable Wi-Fi adapter."
+    },
+    {
+      "id": "multimon-ng",
+      "name": "multimon-ng",
+      "source": "apt",
+      "package": "multimon-ng",
+      "category": "wireless",
+      "description": "Digital radio transmission decoder",
+      "aliases": [
+        "radio",
+        "pager",
+        "aprs"
+      ]
+    },
+    {
+      "id": "rtl-sdr",
+      "name": "RTL-SDR",
+      "source": "apt",
+      "package": "rtl-sdr",
+      "category": "wireless",
+      "description": "RTL2832U software-defined radio tools",
+      "aliases": [
+        "sdr",
+        "radio",
+        "rtl2832"
+      ],
+      "note": "Requires a compatible RTL-SDR USB receiver."
+    },
+    {
+      "id": "soapysdr-tools",
+      "name": "SoapySDR Tools",
+      "source": "apt",
+      "package": "soapysdr-tools",
+      "category": "wireless",
+      "description": "Vendor-neutral SDR interface tools",
+      "aliases": [
+        "sdr",
+        "radio",
+        "soapy"
+      ]
+    },
+    {
+      "id": "wireless-tools",
+      "name": "Wireless Tools",
+      "source": "apt",
+      "package": "wireless-tools",
+      "category": "wireless",
+      "description": "Legacy iwconfig and iwlist wireless utilities",
+      "aliases": [
+        "wifi",
+        "wireless",
+        "iwconfig"
+      ]
+    },
+    {
+      "id": "apktool",
+      "name": "Apktool",
+      "source": "apt",
+      "package": "apktool",
+      "category": "cyber",
+      "description": "Android APK reverse-engineering toolkit",
+      "aliases": [
+        "android",
+        "reverse",
+        "apk"
+      ],
+      "note": "Requires a Java runtime (OpenJDK)."
+    },
+    {
+      "id": "dc3dd",
+      "name": "dc3dd",
+      "source": "apt",
+      "package": "dc3dd",
+      "category": "cyber",
+      "description": "Forensic dd with hashing and error handling",
+      "aliases": [
+        "forensics",
+        "imaging",
+        "dd"
+      ]
+    },
+    {
+      "id": "dcfldd",
+      "name": "dcfldd",
+      "source": "apt",
+      "package": "dcfldd",
+      "category": "cyber",
+      "description": "Enhanced dd for forensic imaging",
+      "aliases": [
+        "forensics",
+        "imaging",
+        "dd"
+      ]
+    },
+    {
+      "id": "edb-debugger",
+      "name": "EDB Debugger",
+      "source": "apt",
+      "package": "edb-debugger",
+      "category": "cyber",
+      "description": "Cross-platform x86/x86-64 debugger",
+      "aliases": [
+        "debugger",
+        "reverse",
+        "binary"
+      ]
+    },
+    {
+      "id": "ent",
+      "name": "ENT",
+      "source": "apt",
+      "package": "ent",
+      "category": "cyber",
+      "description": "Pseudorandom number sequence test",
+      "aliases": [
+        "random",
+        "crypto",
+        "entropy"
+      ]
+    },
+    {
+      "id": "extundelete",
+      "name": "extundelete",
+      "source": "apt",
+      "package": "extundelete",
+      "category": "cyber",
+      "description": "Recover deleted files from ext3/ext4",
+      "aliases": [
+        "forensics",
+        "recovery",
+        "ext4"
+      ],
+      "note": "Mount the filesystem read-only before attempting recovery."
+    },
+    {
+      "id": "guymager",
+      "name": "Guymager",
+      "source": "apt",
+      "package": "guymager",
+      "category": "cyber",
+      "description": "Qt forensic disk imaging tool",
+      "aliases": [
+        "forensics",
+        "imaging",
+        "disk"
+      ]
+    },
+    {
+      "id": "hashdeep",
+      "name": "hashdeep",
+      "source": "apt",
+      "package": "hashdeep",
+      "category": "cyber",
+      "description": "Recursive and piecewise hashing tool",
+      "aliases": [
+        "forensics",
+        "hash",
+        "integrity"
+      ]
+    },
+    {
+      "id": "exiftool",
+      "name": "ExifTool",
+      "source": "apt",
+      "package": "libimage-exiftool-perl",
+      "category": "cyber",
+      "description": "Read and write metadata in media files",
+      "aliases": [
+        "exif",
+        "metadata",
+        "forensics"
+      ]
+    },
+    {
+      "id": "outguess",
+      "name": "OutGuess",
+      "source": "apt",
+      "package": "outguess",
+      "category": "cyber",
+      "description": "Steganographic data hiding tool",
+      "aliases": [
+        "stego",
+        "hidden",
+        "images"
+      ]
+    },
+    {
+      "id": "pngcheck",
+      "name": "pngcheck",
+      "source": "apt",
+      "package": "pngcheck",
+      "category": "cyber",
+      "description": "Validate and inspect PNG images",
+      "aliases": [
+        "png",
+        "stego",
+        "image"
+      ]
+    },
+    {
+      "id": "scalpel",
+      "name": "Scalpel",
+      "source": "apt",
+      "package": "scalpel",
+      "category": "cyber",
+      "description": "Fast file carving and recovery",
+      "aliases": [
+        "forensics",
+        "carving",
+        "recovery"
+      ]
+    },
+    {
+      "id": "ssdeep",
+      "name": "ssdeep",
+      "source": "apt",
+      "package": "ssdeep",
+      "category": "cyber",
+      "description": "Fuzzy hashing for similarity analysis",
+      "aliases": [
+        "forensics",
+        "hash",
+        "similarity"
+      ]
+    },
+    {
+      "id": "steghide",
+      "name": "Steghide",
+      "source": "apt",
+      "package": "steghide",
+      "category": "cyber",
+      "description": "Hide data inside image and audio files",
+      "aliases": [
+        "stego",
+        "hidden",
+        "images"
+      ]
+    },
+    {
+      "id": "bwm-ng",
+      "name": "BWM-NG",
+      "source": "apt",
+      "package": "bwm-ng",
+      "category": "networking",
+      "description": "Console bandwidth monitor",
+      "aliases": [
+        "bandwidth",
+        "network",
+        "monitor"
+      ]
+    },
+    {
+      "id": "bind9-dnsutils",
+      "name": "DNS Utils",
+      "source": "apt",
+      "package": "bind9-dnsutils",
+      "category": "networking",
+      "description": "DNS lookup utilities including dig and nslookup",
+      "aliases": [
+        "dig",
+        "dns",
+        "lookup"
+      ]
+    },
+    {
+      "id": "dnscrypt-proxy",
+      "name": "DNSCrypt Proxy",
+      "source": "apt",
+      "package": "dnscrypt-proxy",
+      "category": "networking",
+      "description": "Encrypted DNS proxy",
+      "aliases": [
+        "dns",
+        "encryption",
+        "proxy"
+      ],
+      "note": "Requires configuration before use."
+    },
+    {
+      "id": "fping",
+      "name": "fping",
+      "source": "apt",
+      "package": "fping",
+      "category": "networking",
+      "description": "Fast ICMP ping sweep tool",
+      "aliases": [
+        "ping",
+        "icmp",
+        "recon"
+      ]
+    },
+    {
+      "id": "iptraf-ng",
+      "name": "IPTraf-ng",
+      "source": "apt",
+      "package": "iptraf-ng",
+      "category": "networking",
+      "description": "Interactive IP LAN monitor",
+      "aliases": [
+        "network",
+        "monitor",
+        "traffic"
+      ]
+    },
+    {
+      "id": "nethogs",
+      "name": "NetHogs",
+      "source": "apt",
+      "package": "nethogs",
+      "category": "networking",
+      "description": "Per-process bandwidth monitor",
+      "aliases": [
+        "bandwidth",
+        "process",
+        "monitor"
+      ]
+    },
+    {
+      "id": "netsniff-ng",
+      "name": "netsniff-ng",
+      "source": "apt",
+      "package": "netsniff-ng",
+      "category": "networking",
+      "description": "High-performance packet sniffing toolkit",
+      "aliases": [
+        "packet",
+        "sniffer",
+        "network"
+      ]
+    },
+    {
+      "id": "ngrep",
+      "name": "ngrep",
+      "source": "apt",
+      "package": "ngrep",
+      "category": "networking",
+      "description": "Grep for network traffic",
+      "aliases": [
+        "packet",
+        "grep",
+        "pcap"
+      ]
+    },
+    {
+      "id": "ntopng",
+      "name": "ntopng",
+      "source": "apt",
+      "package": "ntopng",
+      "category": "networking",
+      "description": "Web-based network traffic analysis",
+      "aliases": [
+        "traffic",
+        "monitor",
+        "flow"
+      ]
+    },
+    {
+      "id": "snort",
+      "name": "Snort",
+      "source": "apt",
+      "package": "snort",
+      "category": "networking",
+      "description": "Network intrusion detection and prevention system",
+      "aliases": [
+        "ids",
+        "ips",
+        "security"
+      ],
+      "note": "Requires rules and configuration for useful detection."
+    },
+    {
+      "id": "strongswan",
+      "name": "strongSwan",
+      "source": "apt",
+      "package": "strongswan",
+      "category": "networking",
+      "description": "IPsec VPN suite",
+      "aliases": [
+        "vpn",
+        "ipsec",
+        "ikev2"
+      ]
+    },
+    {
+      "id": "suricata",
+      "name": "Suricata",
+      "source": "apt",
+      "package": "suricata",
+      "category": "networking",
+      "description": "High-performance IDS/IPS and security monitoring",
+      "aliases": [
+        "ids",
+        "ips",
+        "security"
+      ],
+      "note": "Requires rules and configuration for useful detection."
+    },
+    {
+      "id": "tcpreplay",
+      "name": "tcpreplay",
+      "source": "apt",
+      "package": "tcpreplay",
+      "category": "networking",
+      "description": "Replay captured packet traces",
+      "aliases": [
+        "pcap",
+        "replay",
+        "traffic"
+      ]
+    },
+    {
+      "id": "torsocks",
+      "name": "torsocks",
+      "source": "apt",
+      "package": "torsocks",
+      "category": "networking",
+      "description": "Route applications through Tor",
+      "aliases": [
+        "tor",
+        "proxy",
+        "anonymity"
+      ]
+    },
+    {
+      "id": "vnstat",
+      "name": "vnStat",
+      "source": "apt",
+      "package": "vnstat",
+      "category": "networking",
+      "description": "Console network traffic monitor",
+      "aliases": [
+        "bandwidth",
+        "traffic",
+        "monitor"
+      ]
+    },
+    {
+      "id": "whois",
+      "name": "Whois",
+      "source": "apt",
+      "package": "whois",
+      "category": "networking",
+      "description": "Domain and IP WHOIS client",
+      "aliases": [
+        "domain",
+        "lookup",
+        "recon"
+      ]
+    },
+    {
+      "id": "rtl-433",
+      "name": "rtl_433",
+      "source": "apt",
+      "package": "rtl-433",
+      "category": "wireless",
+      "description": "Decode 433/868/915 MHz radio devices",
+      "aliases": [
+        "sdr",
+        "radio",
+        "sensors"
+      ],
+      "note": "Requires a compatible RTL-SDR receiver."
+    },
+    {
+      "id": "limesuite",
+      "name": "Lime Suite",
+      "source": "apt",
+      "package": "limesuite",
+      "category": "wireless",
+      "description": "LimeSDR drivers and device utilities",
+      "aliases": [
+        "sdr",
+        "limesdr",
+        "radio"
+      ],
+      "note": "Requires LimeSDR or compatible hardware."
+    },
+    {
+      "id": "uhd-host",
+      "name": "UHD Host",
+      "source": "apt",
+      "package": "uhd-host",
+      "category": "wireless",
+      "description": "USRP hardware driver utilities",
+      "aliases": [
+        "sdr",
+        "usrp",
+        "radio"
+      ],
+      "note": "Requires USRP or compatible hardware."
+    },
+    {
+      "id": "cubicsdr",
+      "name": "CubicSDR",
+      "source": "apt",
+      "package": "cubicsdr",
+      "category": "wireless",
+      "description": "Cross-platform software-defined radio receiver",
+      "aliases": [
+        "sdr",
+        "radio",
+        "receiver"
+      ],
+      "note": "Requires compatible SDR hardware."
+    }
+  ]
+}

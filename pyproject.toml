@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentinelcli"
+dynamic = ["version"]
+description = "A terminal UI for installing curated Ubuntu apt and snap packages"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "aditya_sri_k", email = "264406829+adityarenduchintala7@users.noreply.github.com" }]
+keywords = ["ubuntu", "apt", "snap", "tui", "package-manager", "cyberpunk"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: System :: Software Distribution",
+  "Topic :: System :: Systems Administration",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/adityarenduchintala7/sentinelcli"
+Issues = "https://github.com/adityarenduchintala7/sentinelcli/issues"
+
+[project.scripts]
+sentinelcli = "sentinelcli.cli:main"
+
+[tool.setuptools]
+packages = ["sentinelcli", "sentinelcli.data"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+"sentinelcli.data" = ["*.json"]
+
+[tool.setuptools.dynamic]
+version = { attr = "sentinelcli.__version__" }
